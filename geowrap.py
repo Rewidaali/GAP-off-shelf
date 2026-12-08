@@ -1,4 +1,4 @@
-"""GeoWrap: post-hoc geometric wrapper (Sec. IV-A of the paper), policy-agnostic core.
+"""GAP: post-hoc geometric wrapper (Sec. IV-A of the paper), policy-agnostic core.
 
 Canonical config g0 = (R0, c0, S0), current config g = (R, c, S).
     R_rel = R R0^T,  Sigma = S S0^-1

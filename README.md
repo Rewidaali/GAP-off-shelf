@@ -1,14 +1,14 @@
-# GeoWrap on Off-the-Shelf Checkpoints
+# GAP on Off-the-Shelf Checkpoints
 
-Testing the **"any trained policy / post-hoc"** claim of GeoWrap on publicly available checkpoints we did not train.
-GeoWrap is a post-hoc geometric wrapper that lets an existing robot policy succeed at out-of-distribution (OOD) task
+Testing the **"any trained policy / post-hoc"** claim of GAP on publicly available checkpoints we did not train.
+GAP is a post-hoc geometric wrapper that lets an existing robot policy succeed at out-of-distribution (OOD) task
 configurations — translated or rotated scenes — without any retraining or fine-tuning.
 
 ---
 
-## What is GeoWrap?
+## What is GAP?
 
-GeoWrap wraps a frozen policy with a coordinate change. Given a canonical training configuration `g0 = (R0, c0)` and a
+GAP wraps a frozen policy with a coordinate change. Given a canonical training configuration `g0 = (R0, c0)` and a
 new target configuration `g = (R, c)`, it maps every observation into the canonical frame before passing it to the
 policy, then maps the policy's action back into the world frame:
 
@@ -23,7 +23,7 @@ which part of the action is Cartesian/angular. No access to policy weights or gr
 
 ## Checkpoints tested
 
-| Checkpoint | Source | Env | Obs type | GeoWrap fit |
+| Checkpoint | Source | Env | Obs type | GAP fit |
 |---|---|---|---|---|
 | `ckpt/dp/pusht` | Chi et al. DP release, low_dim | `equidiff` | 9×2 keypoints + agent xy | Clean SE(2) |
 | `ckpt/dp/square_ph` | DP release, low_dim | `equidiff` | nut pose, eef pos/quat, gripper | SE(3) translation + yaw |
@@ -41,7 +41,7 @@ which part of the action is Cartesian/angular. No access to policy weights or gr
 
 Script: `exp_pusht_geowrap.py` → `results/pusht/`
 
-| Family | # conds | Naive success % | GeoWrap success % |
+| Family | # conds | Naive success % | GAP success % |
 |---|---|---|---|
 | In-distribution | 1 | 65 | 70 |
 | Translation (±60/±100 px) | 10 | 0 | 61 |
@@ -51,7 +51,7 @@ Script: `exp_pusht_geowrap.py` → `results/pusht/`
 
 #### Demo videos — DP PushT
 
-| In-distribution | Naive OOD | GeoWrap OOD |
+| In-distribution | Naive OOD | GAP OOD |
 |:---:|:---:|:---:|
 | [▶ in-dist](demo_gui/assets/dp_pusht/id.mp4) | [▶ cfg0 naive](demo_gui/assets/dp_pusht/cfg0_naive.mp4) | [▶ cfg0 ours](demo_gui/assets/dp_pusht/cfg0_ours.mp4) |
 | | [▶ cfg1 naive](demo_gui/assets/dp_pusht/cfg1_naive.mp4) | [▶ cfg1 ours](demo_gui/assets/dp_pusht/cfg1_ours.mp4) |
@@ -65,7 +65,7 @@ Script: `exp_square_geowrap.py` → `results/square/`
 
 Peg fixture moved; robot base fixed. robosuite 1.4.1 (checkpoint trained on 1.2 fork).
 
-| Family | # conds | Naive % | GeoWrap (no init) % | GeoWrap (Alg. 1) % |
+| Family | # conds | Naive % | GAP (no init) % | GAP (Alg. 1) % |
 |---|---|---|---|---|
 | In-distribution | 1 | 100 | 90 | 90 |
 | Translation (±5/±10 cm) | 8 | 1 | 62 | 62 |
@@ -74,13 +74,13 @@ Peg fixture moved; robot base fixed. robosuite 1.4.1 (checkpoint trained on 1.2 
 | **All OOD pooled** | 20 | **21 / 400 = 5%** | **151 / 400 = 38%** | **219 / 400 = 55%** |
 
 **Key observations:**
-- Toward robot / sideways (`tx-`, `ty±`): 81% with GeoWrap; away from robot (`tx+10, +10 cm`): 13% — arm reaches workspace limit.
+- Toward robot / sideways (`tx-`, `ty±`): 81% with GAP; away from robot (`tx+10, +10 cm`): 13% — arm reaches workspace limit.
 - Positive yaw +15–+45°: 90% with Alg. 1 vs 42% without — the initial-configuration transfer step matters.
 - Negative yaw: success falls as joints approach limits (0.22–0.91 fraction within 3° of a joint limit at −15° to −90°).
 
 #### Demo videos — DP Square
 
-| In-distribution | Naive OOD | GeoWrap OOD |
+| In-distribution | Naive OOD | GAP OOD |
 |:---:|:---:|:---:|
 | [▶ in-dist](demo_gui/assets/dp_square/id.mp4) | [▶ cfg0 naive](demo_gui/assets/dp_square/cfg0_naive.mp4) | [▶ cfg0 ours](demo_gui/assets/dp_square/cfg0_ours.mp4) |
 | | [▶ cfg1 naive](demo_gui/assets/dp_square/cfg1_naive.mp4) | [▶ cfg1 ours](demo_gui/assets/dp_square/cfg1_ours.mp4) |
@@ -95,7 +95,7 @@ Script: `exp_pusht_image_geowrap.py` → `results/pusht_image/`
 Vision-dominant: the block and goal appear only in a 96×96 image. Three arms compared:
 state-only wrapper (paper's standard), state + SE(2) image warp (affine warp of the frame into the canonical view).
 
-| Family | # conds | Naive % | GeoWrap state-only % | GeoWrap + image warp % |
+| Family | # conds | Naive % | GAP state-only % | GAP + image warp % |
 |---|---|---|---|---|
 | In-distribution | 1 | 80 | 70 | 50 |
 | Translation 60 px | 4 | 0 | 32 | 56 |
@@ -127,18 +127,18 @@ on actions. An "oracle" arm replaces the image with a render of the canonical sc
 
 **Transfer-cube (successes / 50):**
 
-| shift | naive | GeoWrap state-only | GeoWrap + oracle image |
+| shift | naive | GAP state-only | GAP + oracle image |
 |---|---|---|---|
 | in-dist | 42 | 41 | 41 |
 | ty −20 / −10 / +10 / +20 cm | 3 / 27 / 18 / 3 | 0 / 6 / 15 / 5 | 31 / 29 / 27 / 23 |
 | tx −20 / −10 / +10 / +20 cm | 2 / 19 / 31 / 8 | 1 / 17 / 3 / 0 | 12 / 29 / 15 / 0 |
 
-**Key finding:** State-only GeoWrap is *worse than naive* for ACT because joint state says "canonical" while the image says "moved."
+**Key finding:** State-only GAP is *worse than naive* for ACT because joint state says "canonical" while the image says "moved."
 x/diagonal shifts move the task into an unreachable workspace region (IK error 4–20 cm) — the wrapper cannot be applied faithfully there.
 
 #### Demo videos — ACT ALOHA
 
-| In-distribution | Naive | GeoWrap state-only | GeoWrap + oracle view |
+| In-distribution | Naive | GAP state-only | GAP + oracle view |
 |:---:|:---:|:---:|:---:|
 | [▶ in-dist](demo_gui/assets/act_aloha/id.mp4) | [▶ cfg0 naive](demo_gui/assets/act_aloha/cfg0_naive.mp4) | [▶ cfg0 state](demo_gui/assets/act_aloha/cfg0_state.mp4) | [▶ cfg0 ours](demo_gui/assets/act_aloha/cfg0_ours.mp4) |
 | | [▶ cfg1 naive](demo_gui/assets/act_aloha/cfg1_naive.mp4) | [▶ cfg1 state](demo_gui/assets/act_aloha/cfg1_state.mp4) | [▶ cfg1 ours](demo_gui/assets/act_aloha/cfg1_ours.mp4) |
@@ -152,7 +152,7 @@ Script: `exp_pusht_act_keypoints_geowrap.py` → `results/pusht_act_keypoints/`
 
 Same task and input type as Result 1 but with an ACT architecture — isolates architecture effects.
 
-| Family | # conds | Naive ACT | ACT + GeoWrap |
+| Family | # conds | Naive ACT | ACT + GAP |
 |---|---|---|---|
 | In-distribution | 1 | 35 / 50 (70%) | 35 / 50 (identical) |
 | Translation 60 / 100 px | 8 | 0 / 400 | 286 / 400 = **72%** |
@@ -160,12 +160,12 @@ Same task and input type as Result 1 but with an ACT architecture — isolates a
 | Rotation + translation | 3 | 0 / 150 | 106 / 150 = **71%** |
 | **All OOD pooled** | 18 | **0 / 900** | **646 / 900 = 72%** |
 
-**Conclusion:** With state input, ACT recovers in-distribution performance under GeoWrap at every OOD pose.
+**Conclusion:** With state input, ACT recovers in-distribution performance under GAP at every OOD pose.
 The ALOHA failures were caused by image-only object information and joint-space actions — not the ACT architecture.
 
 #### Demo videos — ACT PushT keypoints
 
-| In-distribution | Naive OOD | GeoWrap OOD |
+| In-distribution | Naive OOD | GAP OOD |
 |:---:|:---:|:---:|
 | [▶ in-dist](demo_gui/assets/act_pusht/id.mp4) | [▶ cfg0 naive](demo_gui/assets/act_pusht/cfg0_naive.mp4) | [▶ cfg0 ours](demo_gui/assets/act_pusht/cfg0_ours.mp4) |
 | | [▶ cfg1 naive](demo_gui/assets/act_pusht/cfg1_naive.mp4) | [▶ cfg1 ours](demo_gui/assets/act_pusht/cfg1_ours.mp4) |
@@ -238,7 +238,7 @@ python video_aloha_act_geowrap.py
 ## Repository structure
 
 ```
-geowrap.py                        # core GeoWrap class (policy-agnostic)
+geowrap.py                        # core GAP class (policy-agnostic)
 exp_pusht_geowrap.py              # Result 1: DP PushT low-dim
 exp_square_geowrap.py             # Result 2: DP Square low-dim
 exp_pusht_image_geowrap.py        # Result 3: LeRobot image DP PushT
@@ -249,7 +249,7 @@ ckpt/                             # downloaded checkpoints (not tracked)
 results/                          # output CSVs, tables, figures, videos
 demo_gui/                         # interactive HTML demo + asset videos
 pih_canon/videos/                 # peg-in-hole canonicalization videos
-diffusion_policy/                 # Chi et al. policy code (submodule / local copy)
+diffusion_policy/                 # Chi et al. policy code (local copy)
 ```
 
 ---
@@ -259,6 +259,6 @@ diffusion_policy/                 # Chi et al. policy code (submodule / local co
 For each checkpoint:
 1. **In-distribution baseline** — confirm the checkpoint behaves as reported.
 2. **Naive OOD** — run the unmodified policy at shifted/rotated task configurations.
-3. **GeoWrap OOD** — wrap the same checkpoint and re-run at the same OOD configurations.
+3. **GAP OOD** — wrap the same checkpoint and re-run at the same OOD configurations.
 
 Canonical frame = the object/fixture that never moved during training (PushT goal pose, Square peg, can target bin).
