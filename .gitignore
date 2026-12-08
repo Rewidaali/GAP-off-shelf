@@ -7,7 +7,6 @@ pih_canon/demo_frames.npz
 # local TeX installation
 .tex/
 
-diffusion_policy/
 
 # python cache
 __pycache__/
