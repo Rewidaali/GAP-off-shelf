@@ -1,0 +1,395 @@
+/home/rewida/miniconda3/envs/equidiff/lib/python3.9/site-packages/pygame/pkgdata.py:25: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import resource_stream, resource_exists
+/home/rewida/miniconda3/envs/equidiff/lib/python3.9/site-packages/torch/cuda/__init__.py:215: UserWarning: 
+NVIDIA GeForce RTX 5090 with CUDA capability sm_120 is not compatible with the current PyTorch installation.
+The current PyTorch install supports CUDA capabilities sm_50 sm_60 sm_61 sm_70 sm_75 sm_80 sm_86 sm_37 sm_90 compute_37.
+If you want to use the NVIDIA GeForce RTX 5090 GPU with PyTorch, please check the instructions at https://pytorch.org/get-started/locally/
+
+  warnings.warn(
+[1m[33m[robosuite WARNING] [0mNo private macro file found! (macros.py:53)
+[1m[33m[robosuite WARNING] [0mIt is recommended to use a private macro file (macros.py:54)
+[1m[33m[robosuite WARNING] [0mTo setup, run: python /home/rewida/miniconda3/envs/equidiff/lib/python3.9/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+pygame 2.6.1 (SDL 2.28.4, Python 3.9.18)
+Hello from the pygame community. https://www.pygame.org/contribute.html
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+Created environment with name NutAssemblySquare
+Action size is 7
+[33mROBOMIMIC WARNING(
+    No environment version found in dataset!
+    Cannot verify if dataset and installed environment versions match
+)[0m
+ckpt epoch=1750-test_mean_score=1.000.ckpt | device cuda:0 | 60 envs
+{"tag": "in_dist", "naive": "20/20 jl0.14", "geowrap": "18/20 jl0.18", "geowrap_noinit": "18/20 jl0.17", "prepos_max_err": "0.0mm/0.0deg"} | 140s
+{"tag": "tx-10cm", "naive": "0/20 jl0.05", "geowrap": "17/20 jl0.00", "geowrap_noinit": "18/20 jl0.00", "prepos_max_err": "2.0mm/0.5deg"} | 178s
+{"tag": "tx-5cm", "naive": "0/20 jl0.22", "geowrap": "14/20 jl0.13", "geowrap_noinit": "13/20 jl0.19", "prepos_max_err": "3.1mm/0.1deg"} | 197s
+{"tag": "tx+5cm", "naive": "1/20 jl0.30", "geowrap": "3/20 jl0.10", "geowrap_noinit": "4/20 jl0.10", "prepos_max_err": "3.2mm/0.1deg"} | 230s
+{"tag": "tx+10cm", "naive": "0/20 jl0.05", "geowrap": "2/20 jl0.14", "geowrap_noinit": "0/20 jl0.08", "prepos_max_err": "2.2mm/0.7deg"} | 234s
+{"tag": "ty-10cm", "naive": "0/20 jl0.22", "geowrap": "18/20 jl0.13", "geowrap_noinit": "16/20 jl0.12", "prepos_max_err": "4.0mm/0.5deg"} | 181s
+{"tag": "ty-5cm", "naive": "0/20 jl0.32", "geowrap": "18/20 jl0.17", "geowrap_noinit": "18/20 jl0.13", "prepos_max_err": "3.7mm/0.3deg"} | 175s
+{"tag": "ty+5cm", "naive": "0/20 jl0.28", "geowrap": "15/20 jl0.14", "geowrap_noinit": "17/20 jl0.12", "prepos_max_err": "3.8mm/0.3deg"} | 189s
+{"tag": "ty+10cm", "naive": "0/20 jl0.16", "geowrap": "12/20 jl0.14", "geowrap_noinit": "13/20 jl0.12", "prepos_max_err": "4.0mm/0.7deg"} | 199s
+{"tag": "rz-90", "naive": "0/20 jl0.00", "geowrap": "0/20 jl0.91", "geowrap_noinit": "0/20 jl0.76", "prepos_max_err": "36.8mm/8.8deg"} | 269s
+{"tag": "rz-45", "naive": "0/20 jl0.00", "geowrap": "5/20 jl0.50", "geowrap_noinit": "2/20 jl0.09", "prepos_max_err": "4.0mm/0.6deg"} | 232s
+{"tag": "rz-30", "naive": "0/20 jl0.03", "geowrap": "12/20 jl0.35", "geowrap_noinit": "4/20 jl0.03", "prepos_max_err": "4.0mm/0.6deg"} | 214s
+{"tag": "rz-15", "naive": "7/20 jl0.10", "geowrap": "13/20 jl0.22", "geowrap_noinit": "8/20 jl0.03", "prepos_max_err": "3.8mm/0.5deg"} | 199s
+{"tag": "rz+15", "naive": "13/20 jl0.16", "geowrap": "19/20 jl0.17", "geowrap_noinit": "14/20 jl0.13", "prepos_max_err": "4.0mm/0.5deg"} | 160s
+{"tag": "rz+30", "naive": "0/20 jl0.07", "geowrap": "17/20 jl0.16", "geowrap_noinit": "6/20 jl0.04", "prepos_max_err": "4.0mm/0.6deg"} | 201s
+{"tag": "rz+45", "naive": "0/20 jl0.00", "geowrap": "18/20 jl0.09", "geowrap_noinit": "5/20 jl0.01", "prepos_max_err": "4.0mm/0.7deg"} | 200s
+{"tag": "rz+90", "naive": "0/20 jl0.00", "geowrap": "2/20 jl0.31", "geowrap_noinit": "0/20 jl0.01", "prepos_max_err": "159.8mm/43.3deg"} | 247s
+{"tag": "rz+30_tx+5", "naive": "0/20 jl0.00", "geowrap": "6/20 jl0.07", "geowrap_noinit": "1/20 jl0.03", "prepos_max_err": "3.8mm/0.6deg"} | 230s
+{"tag": "rz-45_tx-10", "naive": "0/20 jl0.00", "geowrap": "4/20 jl0.56", "geowrap_noinit": "2/20 jl0.00", "prepos_max_err": "3.8mm/0.5deg"} | 225s
+{"tag": "rz+45_ty+10", "naive": "0/20 jl0.03", "geowrap": "13/20 jl0.08", "geowrap_noinit": "2/20 jl0.01", "prepos_max_err": "4.0mm/0.6deg"} | 217s
+{"tag": "rz-30_ty-5", "naive": "0/20 jl0.14", "geowrap": "11/20 jl0.23", "geowrap_noinit": "8/20 jl0.05", "prepos_max_err": "3.9mm/0.6deg"} | 215s

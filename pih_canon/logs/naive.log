@@ -1,0 +1,257 @@
+/home/rewida/miniconda3/envs/equi/lib/python3.10/site-packages/gymnasium/spaces/box.py:235: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+/home/rewida/miniconda3/envs/equi/lib/python3.10/site-packages/gymnasium/spaces/box.py:305: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+    [ep 1] settling to far-start [0.553 0.101 0.139] ...  ready  tcp=[0.455 0.054 0.139]  xy_dist=74.0mm  (intended 180.3mm)
+  [WARNING] Robot only reached 74.0mm from hole (intended 180.3mm). Workspace limit?
+    [ep 2] settling to far-start [0.553 0.101 0.139] ...  ready  tcp=[0.455 0.052 0.139]  xy_dist=73.0mm  (intended 180.3mm)
+  [WARNING] Robot only reached 73.0mm from hole (intended 180.3mm). Workspace limit?
+    [ep 3] settling to far-start [0.553 0.101 0.139] ...  ready  tcp=[0.454 0.053 0.139]  xy_dist=73.0mm  (intended 180.3mm)
+  [WARNING] Robot only reached 73.0mm from hole (intended 180.3mm). Workspace limit?
+    [ep 4] settling to far-start [0.553 0.101 0.139] ...  ready  tcp=[0.455 0.053 0.139]  xy_dist=73.6mm  (intended 180.3mm)
+  [WARNING] Robot only reached 73.6mm from hole (intended 180.3mm). Workspace limit?
+    [ep 5] settling to far-start [0.553 0.101 0.139] ...  ready  tcp=[0.454 0.053 0.139]  xy_dist=73.3mm  (intended 180.3mm)
+  [WARNING] Robot only reached 73.3mm from hole (intended 180.3mm). Workspace limit?
+{"method": "naive", "tag": "train", "ok": "4/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 11s
+    [ep 1] settling to far-start [0.503 0.001 0.139] ...  ready  tcp=[0.451 0.001 0.139]  xy_dist=48.2mm  (intended 100.0mm)
+  [WARNING] Robot only reached 48.2mm from hole (intended 100.0mm). Workspace limit?
+    [ep 2] settling to far-start [0.503 0.001 0.139] ...  ready  tcp=[0.45  0.001 0.139]  xy_dist=46.7mm  (intended 100.0mm)
+  [WARNING] Robot only reached 46.7mm from hole (intended 100.0mm). Workspace limit?
+    [ep 3] settling to far-start [0.503 0.001 0.139] ...  ready  tcp=[0.451 0.001 0.139]  xy_dist=47.8mm  (intended 100.0mm)
+  [WARNING] Robot only reached 47.8mm from hole (intended 100.0mm). Workspace limit?
+    [ep 4] settling to far-start [0.503 0.001 0.139] ...  ready  tcp=[0.451 0.001 0.139]  xy_dist=48.2mm  (intended 100.0mm)
+  [WARNING] Robot only reached 48.2mm from hole (intended 100.0mm). Workspace limit?
+    [ep 5] settling to far-start [0.503 0.001 0.139] ...  ready  tcp=[0.42  0.001 0.127]  xy_dist=16.8mm  (intended 100.0mm)
+  [WARNING] Robot only reached 16.8mm from hole (intended 100.0mm). Workspace limit?
+{"method": "naive", "tag": "r100_a000", "ok": "5/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 3s
+    [ep 1] settling to far-start [0.474 0.072 0.139] ...  ready  tcp=[0.455 0.052 0.139]  xy_dist=72.8mm  (intended 100.0mm)
+    [ep 2] settling to far-start [0.474 0.072 0.139] ...  ready  tcp=[0.454 0.053 0.139]  xy_dist=73.1mm  (intended 100.0mm)
+    [ep 3] settling to far-start [0.474 0.072 0.139] ...  ready  tcp=[0.455 0.052 0.139]  xy_dist=72.7mm  (intended 100.0mm)
+    [ep 4] settling to far-start [0.474 0.072 0.139] ...  ready  tcp=[0.454 0.053 0.139]  xy_dist=72.8mm  (intended 100.0mm)
+    [ep 5] settling to far-start [0.474 0.072 0.139] ...  ready  tcp=[0.454 0.053 0.139]  xy_dist=73.0mm  (intended 100.0mm)
+{"method": "naive", "tag": "r100_a045", "ok": "4/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 11s
+    [ep 1] settling to far-start [0.403 0.101 0.139] ...  ready  tcp=[0.403 0.06  0.139]  xy_dist=58.8mm  (intended 100.0mm)
+  [WARNING] Robot only reached 58.8mm from hole (intended 100.0mm). Workspace limit?
+    [ep 2] settling to far-start [0.403 0.101 0.139] ...  ready  tcp=[0.403 0.007 0.116]  xy_dist=6.3mm  (intended 100.0mm)
+  [WARNING] Robot only reached 6.3mm from hole (intended 100.0mm). Workspace limit?
+    [ep 3] settling to far-start [0.403 0.101 0.139] ...  ready  tcp=[0.403 0.059 0.139]  xy_dist=58.2mm  (intended 100.0mm)
+  [WARNING] Robot only reached 58.2mm from hole (intended 100.0mm). Workspace limit?
+    [ep 4] settling to far-start [0.403 0.101 0.139] ...  ready  tcp=[0.403 0.006 0.116]  xy_dist=5.4mm  (intended 100.0mm)
+  [WARNING] Robot only reached 5.4mm from hole (intended 100.0mm). Workspace limit?
+    [ep 5] settling to far-start [0.403 0.101 0.139] ...  ready  tcp=[0.403 0.06  0.139]  xy_dist=59.3mm  (intended 100.0mm)
+  [WARNING] Robot only reached 59.3mm from hole (intended 100.0mm). Workspace limit?
+{"method": "naive", "tag": "r100_a090", "ok": "5/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 4s
+    [ep 1] settling to far-start [0.332 0.072 0.139] ...  ready  tcp=[0.333 0.071 0.139]  xy_dist=99.1mm  (intended 100.0mm)
+    [ep 2] settling to far-start [0.332 0.072 0.139] ...  ready  tcp=[0.333 0.071 0.139]  xy_dist=99.1mm  (intended 100.0mm)
+    [ep 3] settling to far-start [0.332 0.072 0.139] ...  ready  tcp=[0.333 0.071 0.139]  xy_dist=99.1mm  (intended 100.0mm)
+    [ep 4] settling to far-start [0.332 0.072 0.139] ...  ready  tcp=[0.333 0.071 0.139]  xy_dist=99.1mm  (intended 100.0mm)
+    [ep 5] settling to far-start [0.332 0.072 0.139] ...  ready  tcp=[0.333 0.071 0.139]  xy_dist=99.1mm  (intended 100.0mm)
+{"method": "naive", "tag": "r100_a135", "ok": "0/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 38s
+    [ep 1] settling to far-start [0.303 0.001 0.139] ...  ready  tcp=[0.383 0.001 0.129]  xy_dist=19.6mm  (intended 100.0mm)
+  [WARNING] Robot only reached 19.6mm from hole (intended 100.0mm). Workspace limit?
+    [ep 2] settling to far-start [0.303 0.001 0.139] ...  ready  tcp=[0.385 0.001 0.129]  xy_dist=18.3mm  (intended 100.0mm)
+  [WARNING] Robot only reached 18.3mm from hole (intended 100.0mm). Workspace limit?
+    [ep 3] settling to far-start [0.303 0.001 0.139] ...  ready  tcp=[0.384 0.001 0.129]  xy_dist=19.2mm  (intended 100.0mm)
+  [WARNING] Robot only reached 19.2mm from hole (intended 100.0mm). Workspace limit?
+    [ep 4] settling to far-start [0.303 0.001 0.139] ...  ready  tcp=[0.384 0.001 0.129]  xy_dist=18.6mm  (intended 100.0mm)
+  [WARNING] Robot only reached 18.6mm from hole (intended 100.0mm). Workspace limit?
+    [ep 5] settling to far-start [0.303 0.001 0.139] ...  ready  tcp=[0.384 0.001 0.129]  xy_dist=18.6mm  (intended 100.0mm)
+  [WARNING] Robot only reached 18.6mm from hole (intended 100.0mm). Workspace limit?
+{"method": "naive", "tag": "r100_a180", "ok": "2/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 23s
+    [ep 1] settling to far-start [ 0.332 -0.07   0.139] ...  ready  tcp=[ 0.342 -0.06   0.139]  xy_dist=85.9mm  (intended 100.0mm)
+    [ep 2] settling to far-start [ 0.332 -0.07   0.139] ...  ready  tcp=[ 0.342 -0.06   0.139]  xy_dist=86.0mm  (intended 100.0mm)
+    [ep 3] settling to far-start [ 0.332 -0.07   0.139] ...  ready  tcp=[ 0.343 -0.06   0.139]  xy_dist=85.7mm  (intended 100.0mm)
+    [ep 4] settling to far-start [ 0.332 -0.07   0.139] ...  ready  tcp=[ 0.333 -0.069  0.139]  xy_dist=99.1mm  (intended 100.0mm)
+    [ep 5] settling to far-start [ 0.332 -0.07   0.139] ...  ready  tcp=[ 0.333 -0.069  0.139]  xy_dist=99.1mm  (intended 100.0mm)
+{"method": "naive", "tag": "r100_a225", "ok": "1/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 33s
+    [ep 1] settling to far-start [ 0.403 -0.099  0.139] ...  ready  tcp=[ 0.403 -0.06   0.139]  xy_dist=60.9mm  (intended 100.0mm)
+    [ep 2] settling to far-start [ 0.403 -0.099  0.139] ...  ready  tcp=[ 0.403 -0.06   0.139]  xy_dist=60.8mm  (intended 100.0mm)
+    [ep 3] settling to far-start [ 0.403 -0.099  0.139] ...  ready  tcp=[ 0.403 -0.059  0.139]  xy_dist=60.5mm  (intended 100.0mm)
+    [ep 4] settling to far-start [ 0.403 -0.099  0.139] ...  ready  tcp=[ 0.403 -0.06   0.139]  xy_dist=61.2mm  (intended 100.0mm)
+    [ep 5] settling to far-start [ 0.403 -0.099  0.139] ...  ready  tcp=[ 0.403 -0.059  0.139]  xy_dist=60.0mm  (intended 100.0mm)
+  [WARNING] Robot only reached 60.0mm from hole (intended 100.0mm). Workspace limit?
+{"method": "naive", "tag": "r100_a270", "ok": "4/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 11s
+    [ep 1] settling to far-start [ 0.474 -0.07   0.139] ...  ready  tcp=[ 0.45  -0.046  0.139]  xy_dist=66.7mm  (intended 100.0mm)
+    [ep 2] settling to far-start [ 0.474 -0.07   0.139] ...  ready  tcp=[ 0.45  -0.047  0.139]  xy_dist=67.3mm  (intended 100.0mm)
+    [ep 3] settling to far-start [ 0.474 -0.07   0.139] ...  ready  tcp=[ 0.449 -0.046  0.139]  xy_dist=65.9mm  (intended 100.0mm)
+    [ep 4] settling to far-start [ 0.474 -0.07   0.139] ...  ready  tcp=[ 0.449 -0.046  0.139]  xy_dist=65.9mm  (intended 100.0mm)
+    [ep 5] settling to far-start [ 0.474 -0.07   0.139] ...  ready  tcp=[ 0.45  -0.048  0.139]  xy_dist=67.6mm  (intended 100.0mm)
+{"method": "naive", "tag": "r100_a315", "ok": "4/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 10s
+    [ep 1] settling to far-start [0.563 0.001 0.139] ...  ready  tcp=[0.451 0.001 0.139]  xy_dist=47.7mm  (intended 160.0mm)
+  [WARNING] Robot only reached 47.7mm from hole (intended 160.0mm). Workspace limit?
+    [ep 2] settling to far-start [0.563 0.001 0.139] ...  ready  tcp=[0.451 0.001 0.139]  xy_dist=47.8mm  (intended 160.0mm)
+  [WARNING] Robot only reached 47.8mm from hole (intended 160.0mm). Workspace limit?
+    [ep 3] settling to far-start [0.563 0.001 0.139] ...  ready  tcp=[0.421 0.001 0.129]  xy_dist=18.0mm  (intended 160.0mm)
+  [WARNING] Robot only reached 18.0mm from hole (intended 160.0mm). Workspace limit?
+    [ep 4] settling to far-start [0.563 0.001 0.139] ...  ready  tcp=[0.451 0.001 0.139]  xy_dist=47.6mm  (intended 160.0mm)
+  [WARNING] Robot only reached 47.6mm from hole (intended 160.0mm). Workspace limit?
+    [ep 5] settling to far-start [0.563 0.001 0.139] ...  ready  tcp=[0.45  0.001 0.139]  xy_dist=46.7mm  (intended 160.0mm)
+  [WARNING] Robot only reached 46.7mm from hole (intended 160.0mm). Workspace limit?
+{"method": "naive", "tag": "r160_a000", "ok": "4/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 12s
+    [ep 1] settling to far-start [0.516 0.114 0.139] ...  ready  tcp=[0.454 0.052 0.139]  xy_dist=72.6mm  (intended 160.0mm)
+  [WARNING] Robot only reached 72.6mm from hole (intended 160.0mm). Workspace limit?
+    [ep 2] settling to far-start [0.516 0.114 0.139] ...  ready  tcp=[0.455 0.053 0.139]  xy_dist=73.9mm  (intended 160.0mm)
+  [WARNING] Robot only reached 73.9mm from hole (intended 160.0mm). Workspace limit?
+    [ep 3] settling to far-start [0.516 0.114 0.139] ...  ready  tcp=[0.455 0.054 0.139]  xy_dist=74.4mm  (intended 160.0mm)
+  [WARNING] Robot only reached 74.4mm from hole (intended 160.0mm). Workspace limit?
+    [ep 4] settling to far-start [0.516 0.114 0.139] ...  ready  tcp=[0.455 0.054 0.139]  xy_dist=74.3mm  (intended 160.0mm)
+  [WARNING] Robot only reached 74.3mm from hole (intended 160.0mm). Workspace limit?
+    [ep 5] settling to far-start [0.516 0.114 0.139] ...  ready  tcp=[0.455 0.053 0.139]  xy_dist=73.3mm  (intended 160.0mm)
+  [WARNING] Robot only reached 73.3mm from hole (intended 160.0mm). Workspace limit?
+{"method": "naive", "tag": "r160_a045", "ok": "3/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 17s
+    [ep 1] settling to far-start [0.403 0.161 0.139] ...  ready  tcp=[0.403 0.007 0.116]  xy_dist=6.0mm  (intended 160.0mm)
+  [WARNING] Robot only reached 6.0mm from hole (intended 160.0mm). Workspace limit?
+    [ep 2] settling to far-start [0.403 0.161 0.139] ...  ready  tcp=[0.403 0.059 0.139]  xy_dist=58.3mm  (intended 160.0mm)
+  [WARNING] Robot only reached 58.3mm from hole (intended 160.0mm). Workspace limit?
+    [ep 3] settling to far-start [0.403 0.161 0.139] ...  ready  tcp=[0.403 0.059 0.139]  xy_dist=58.4mm  (intended 160.0mm)
+  [WARNING] Robot only reached 58.4mm from hole (intended 160.0mm). Workspace limit?
+    [ep 4] settling to far-start [0.403 0.161 0.139] ...  ready  tcp=[0.403 0.059 0.139]  xy_dist=58.3mm  (intended 160.0mm)
+  [WARNING] Robot only reached 58.3mm from hole (intended 160.0mm). Workspace limit?
+    [ep 5] settling to far-start [0.403 0.161 0.139] ...  ready  tcp=[0.403 0.061 0.139]  xy_dist=59.6mm  (intended 160.0mm)
+  [WARNING] Robot only reached 59.6mm from hole (intended 160.0mm). Workspace limit?
+{"method": "naive", "tag": "r160_a090", "ok": "3/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 16s
+    [ep 1] settling to far-start [0.29  0.114 0.139] ...  ready  tcp=[0.29  0.113 0.139]  xy_dist=159.1mm  (intended 160.0mm)
+    [ep 2] settling to far-start [0.29  0.114 0.139] ...  ready  tcp=[0.29  0.113 0.139]  xy_dist=159.1mm  (intended 160.0mm)
+    [ep 3] settling to far-start [0.29  0.114 0.139] ...  ready  tcp=[0.291 0.114 0.139]  xy_dist=159.1mm  (intended 160.0mm)
+    [ep 4] settling to far-start [0.29  0.114 0.139] ...  ready  tcp=[0.291 0.113 0.139]  xy_dist=159.1mm  (intended 160.0mm)
+    [ep 5] settling to far-start [0.29  0.114 0.139] ...  ready  tcp=[0.291 0.114 0.139]  xy_dist=159.1mm  (intended 160.0mm)
+{"method": "naive", "tag": "r160_a135", "ok": "3/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 21s
+    [ep 1] settling to far-start [0.243 0.001 0.139] ...  ready  tcp=[0.354 0.001 0.139]  xy_dist=48.7mm  (intended 160.0mm)
+  [WARNING] Robot only reached 48.7mm from hole (intended 160.0mm). Workspace limit?
+    [ep 2] settling to far-start [0.243 0.001 0.139] ...  ready  tcp=[0.383 0.001 0.129]  xy_dist=19.9mm  (intended 160.0mm)
+  [WARNING] Robot only reached 19.9mm from hole (intended 160.0mm). Workspace limit?
+    [ep 3] settling to far-start [0.243 0.001 0.139] ...  ready  tcp=[0.384 0.001 0.129]  xy_dist=18.7mm  (intended 160.0mm)
+  [WARNING] Robot only reached 18.7mm from hole (intended 160.0mm). Workspace limit?
+    [ep 4] settling to far-start [0.243 0.001 0.139] ...  ready  tcp=[0.354 0.001 0.139]  xy_dist=48.7mm  (intended 160.0mm)
+  [WARNING] Robot only reached 48.7mm from hole (intended 160.0mm). Workspace limit?
+    [ep 5] settling to far-start [0.243 0.001 0.139] ...  ready  tcp=[0.355 0.001 0.139]  xy_dist=47.5mm  (intended 160.0mm)
+  [WARNING] Robot only reached 47.5mm from hole (intended 160.0mm). Workspace limit?
+{"method": "naive", "tag": "r160_a180", "ok": "3/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 18s
+    [ep 1] settling to far-start [ 0.29  -0.112  0.139] ...  ready  tcp=[ 0.29  -0.111  0.139]  xy_dist=159.1mm  (intended 160.0mm)
+    [ep 2] settling to far-start [ 0.29  -0.112  0.139] ...  ready  tcp=[ 0.29  -0.111  0.139]  xy_dist=159.1mm  (intended 160.0mm)
+    [ep 3] settling to far-start [ 0.29  -0.112  0.139] ...  ready  tcp=[ 0.29  -0.111  0.139]  xy_dist=159.2mm  (intended 160.0mm)
+    [ep 4] settling to far-start [ 0.29  -0.112  0.139] ...  ready  tcp=[ 0.29  -0.111  0.139]  xy_dist=159.1mm  (intended 160.0mm)
+    [ep 5] settling to far-start [ 0.29  -0.112  0.139] ...  ready  tcp=[ 0.29  -0.111  0.139]  xy_dist=159.1mm  (intended 160.0mm)
+{"method": "naive", "tag": "r160_a225", "ok": "0/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 34s
+    [ep 1] settling to far-start [ 0.403 -0.159  0.139] ...  ready  tcp=[ 0.403 -0.059  0.139]  xy_dist=59.6mm  (intended 160.0mm)
+  [WARNING] Robot only reached 59.6mm from hole (intended 160.0mm). Workspace limit?
+    [ep 2] settling to far-start [ 0.403 -0.159  0.139] ...  ready  tcp=[ 0.403 -0.059  0.139]  xy_dist=60.4mm  (intended 160.0mm)
+  [WARNING] Robot only reached 60.4mm from hole (intended 160.0mm). Workspace limit?
+    [ep 3] settling to far-start [ 0.403 -0.159  0.139] ...  ready  tcp=[ 0.403 -0.059  0.139]  xy_dist=59.8mm  (intended 160.0mm)
+  [WARNING] Robot only reached 59.8mm from hole (intended 160.0mm). Workspace limit?
+    [ep 4] settling to far-start [ 0.403 -0.159  0.139] ...  ready  tcp=[ 0.403 -0.059  0.139]  xy_dist=60.0mm  (intended 160.0mm)
+  [WARNING] Robot only reached 60.0mm from hole (intended 160.0mm). Workspace limit?
+    [ep 5] settling to far-start [ 0.403 -0.159  0.139] ...  ready  tcp=[ 0.403 -0.059  0.139]  xy_dist=59.7mm  (intended 160.0mm)
+  [WARNING] Robot only reached 59.7mm from hole (intended 160.0mm). Workspace limit?
+{"method": "naive", "tag": "r160_a270", "ok": "1/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 33s
+    [ep 1] settling to far-start [ 0.516 -0.112  0.139] ...  ready  tcp=[ 0.451 -0.046  0.139]  xy_dist=66.8mm  (intended 160.0mm)
+  [WARNING] Robot only reached 66.8mm from hole (intended 160.0mm). Workspace limit?
+    [ep 2] settling to far-start [ 0.516 -0.112  0.139] ...  ready  tcp=[ 0.451 -0.046  0.139]  xy_dist=67.5mm  (intended 160.0mm)
+  [WARNING] Robot only reached 67.5mm from hole (intended 160.0mm). Workspace limit?
+    [ep 3] settling to far-start [ 0.516 -0.112  0.139] ...  ready  tcp=[ 0.451 -0.047  0.139]  xy_dist=67.6mm  (intended 160.0mm)
+  [WARNING] Robot only reached 67.6mm from hole (intended 160.0mm). Workspace limit?
+    [ep 4] settling to far-start [ 0.516 -0.112  0.139] ...  ready  tcp=[ 0.45  -0.046  0.139]  xy_dist=67.0mm  (intended 160.0mm)
+  [WARNING] Robot only reached 67.0mm from hole (intended 160.0mm). Workspace limit?
+    [ep 5] settling to far-start [ 0.516 -0.112  0.139] ...  ready  tcp=[ 0.45  -0.047  0.139]  xy_dist=67.7mm  (intended 160.0mm)
+  [WARNING] Robot only reached 67.7mm from hole (intended 160.0mm). Workspace limit?
+{"method": "naive", "tag": "r160_a315", "ok": "5/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 3s
+    [ep 1] settling to far-start [0.623 0.001 0.139] ...  ready  tcp=[0.451 0.001 0.139]  xy_dist=48.1mm  (intended 220.0mm)
+  [WARNING] Robot only reached 48.1mm from hole (intended 220.0mm). Workspace limit?
+    [ep 2] settling to far-start [0.623 0.001 0.139] ...  ready  tcp=[0.451 0.001 0.139]  xy_dist=47.9mm  (intended 220.0mm)
+  [WARNING] Robot only reached 47.9mm from hole (intended 220.0mm). Workspace limit?
+    [ep 3] settling to far-start [0.623 0.001 0.139] ...  ready  tcp=[0.451 0.001 0.139]  xy_dist=48.3mm  (intended 220.0mm)
+  [WARNING] Robot only reached 48.3mm from hole (intended 220.0mm). Workspace limit?
+    [ep 4] settling to far-start [0.623 0.001 0.139] ...  ready  tcp=[0.422 0.001 0.128]  xy_dist=18.6mm  (intended 220.0mm)
+  [WARNING] Robot only reached 18.6mm from hole (intended 220.0mm). Workspace limit?
+    [ep 5] settling to far-start [0.623 0.001 0.139] ...  ready  tcp=[0.419 0.001 0.126]  xy_dist=16.4mm  (intended 220.0mm)
+  [WARNING] Robot only reached 16.4mm from hole (intended 220.0mm). Workspace limit?
+{"method": "naive", "tag": "r220_a000", "ok": "3/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 16s
+    [ep 1] settling to far-start [0.559 0.157 0.139] ...  ready  tcp=[0.455 0.054 0.139]  xy_dist=74.0mm  (intended 220.0mm)
+  [WARNING] Robot only reached 74.0mm from hole (intended 220.0mm). Workspace limit?
+    [ep 2] settling to far-start [0.559 0.157 0.139] ...  ready  tcp=[0.455 0.052 0.139]  xy_dist=73.0mm  (intended 220.0mm)
+  [WARNING] Robot only reached 73.0mm from hole (intended 220.0mm). Workspace limit?
+    [ep 3] settling to far-start [0.559 0.157 0.139] ...  ready  tcp=[0.454 0.052 0.139]  xy_dist=72.5mm  (intended 220.0mm)
+  [WARNING] Robot only reached 72.5mm from hole (intended 220.0mm). Workspace limit?
+    [ep 4] settling to far-start [0.559 0.157 0.139] ...  ready  tcp=[0.454 0.054 0.139]  xy_dist=73.6mm  (intended 220.0mm)
+  [WARNING] Robot only reached 73.6mm from hole (intended 220.0mm). Workspace limit?
+    [ep 5] settling to far-start [0.559 0.157 0.139] ...  ready  tcp=[0.454 0.054 0.139]  xy_dist=73.6mm  (intended 220.0mm)
+  [WARNING] Robot only reached 73.6mm from hole (intended 220.0mm). Workspace limit?
+{"method": "naive", "tag": "r220_a045", "ok": "5/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 4s
+    [ep 1] settling to far-start [0.403 0.221 0.139] ...  ready  tcp=[0.402 0.008 0.116]  xy_dist=6.6mm  (intended 220.0mm)
+  [WARNING] Robot only reached 6.6mm from hole (intended 220.0mm). Workspace limit?
+    [ep 2] settling to far-start [0.403 0.221 0.139] ...  ready  tcp=[0.403 0.059 0.139]  xy_dist=57.8mm  (intended 220.0mm)
+  [WARNING] Robot only reached 57.8mm from hole (intended 220.0mm). Workspace limit?
+    [ep 3] settling to far-start [0.403 0.221 0.139] ...  ready  tcp=[0.403 0.06  0.139]  xy_dist=58.8mm  (intended 220.0mm)
+  [WARNING] Robot only reached 58.8mm from hole (intended 220.0mm). Workspace limit?
+    [ep 4] settling to far-start [0.403 0.221 0.139] ...  ready  tcp=[0.403 0.059 0.139]  xy_dist=58.3mm  (intended 220.0mm)
+  [WARNING] Robot only reached 58.3mm from hole (intended 220.0mm). Workspace limit?
+    [ep 5] settling to far-start [0.403 0.221 0.139] ...  ready  tcp=[0.403 0.008 0.116]  xy_dist=6.7mm  (intended 220.0mm)
+  [WARNING] Robot only reached 6.7mm from hole (intended 220.0mm). Workspace limit?
+{"method": "naive", "tag": "r220_a090", "ok": "1/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 30s
+    [ep 1] settling to far-start [0.247 0.157 0.139] ...  ready  tcp=[0.248 0.156 0.139]  xy_dist=219.1mm  (intended 220.0mm)
+    [ep 2] settling to far-start [0.247 0.157 0.139] ...  ready  tcp=[0.248 0.156 0.139]  xy_dist=219.1mm  (intended 220.0mm)
+    [ep 3] settling to far-start [0.247 0.157 0.139] ...  ready  tcp=[0.248 0.156 0.139]  xy_dist=219.1mm  (intended 220.0mm)
+    [ep 4] settling to far-start [0.247 0.157 0.139] ...  ready  tcp=[0.248 0.156 0.139]  xy_dist=219.1mm  (intended 220.0mm)
+    [ep 5] settling to far-start [0.247 0.157 0.139] ...  ready  tcp=[0.248 0.156 0.139]  xy_dist=219.1mm  (intended 220.0mm)
+{"method": "naive", "tag": "r220_a135", "ok": "0/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 35s
+    [ep 1] settling to far-start [0.183 0.001 0.139] ...  ready  tcp=[0.355 0.001 0.139]  xy_dist=47.7mm  (intended 220.0mm)
+  [WARNING] Robot only reached 47.7mm from hole (intended 220.0mm). Workspace limit?
+    [ep 2] settling to far-start [0.183 0.001 0.139] ...  ready  tcp=[0.385 0.001 0.129]  xy_dist=18.4mm  (intended 220.0mm)
+  [WARNING] Robot only reached 18.4mm from hole (intended 220.0mm). Workspace limit?
+    [ep 3] settling to far-start [0.183 0.001 0.139] ...  ready  tcp=[0.384 0.001 0.129]  xy_dist=19.1mm  (intended 220.0mm)
+  [WARNING] Robot only reached 19.1mm from hole (intended 220.0mm). Workspace limit?
+    [ep 4] settling to far-start [0.183 0.001 0.139] ...  ready  tcp=[0.355 0.001 0.139]  xy_dist=47.6mm  (intended 220.0mm)
+  [WARNING] Robot only reached 47.6mm from hole (intended 220.0mm). Workspace limit?
+    [ep 5] settling to far-start [0.183 0.001 0.139] ...  ready  tcp=[0.383 0.001 0.129]  xy_dist=19.7mm  (intended 220.0mm)
+  [WARNING] Robot only reached 19.7mm from hole (intended 220.0mm). Workspace limit?
+{"method": "naive", "tag": "r220_a180", "ok": "2/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 22s
+    [ep 1] settling to far-start [ 0.247 -0.155  0.139] ...  ready  tcp=[ 0.248 -0.154  0.139]  xy_dist=219.1mm  (intended 220.0mm)
+    [ep 2] settling to far-start [ 0.247 -0.155  0.139] ...  ready  tcp=[ 0.248 -0.154  0.139]  xy_dist=219.2mm  (intended 220.0mm)
+    [ep 3] settling to far-start [ 0.247 -0.155  0.139] ...  ready  tcp=[ 0.248 -0.154  0.139]  xy_dist=219.2mm  (intended 220.0mm)
+    [ep 4] settling to far-start [ 0.247 -0.155  0.139] ...  ready  tcp=[ 0.248 -0.154  0.139]  xy_dist=219.2mm  (intended 220.0mm)
+    [ep 5] settling to far-start [ 0.247 -0.155  0.139] ...  ready  tcp=[ 0.248 -0.154  0.139]  xy_dist=219.1mm  (intended 220.0mm)
+{"method": "naive", "tag": "r220_a225", "ok": "0/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 34s
+    [ep 1] settling to far-start [ 0.403 -0.219  0.139] ...  ready  tcp=[ 0.403 -0.06   0.139]  xy_dist=60.8mm  (intended 220.0mm)
+  [WARNING] Robot only reached 60.8mm from hole (intended 220.0mm). Workspace limit?
+    [ep 2] settling to far-start [ 0.403 -0.219  0.139] ...  ready  tcp=[ 0.403 -0.059  0.139]  xy_dist=60.4mm  (intended 220.0mm)
+  [WARNING] Robot only reached 60.4mm from hole (intended 220.0mm). Workspace limit?
+    [ep 3] settling to far-start [ 0.403 -0.219  0.139] ...  ready  tcp=[ 0.403 -0.059  0.139]  xy_dist=59.7mm  (intended 220.0mm)
+  [WARNING] Robot only reached 59.7mm from hole (intended 220.0mm). Workspace limit?
+    [ep 4] settling to far-start [ 0.403 -0.219  0.139] ...  ready  tcp=[ 0.403 -0.06   0.139]  xy_dist=61.0mm  (intended 220.0mm)
+  [WARNING] Robot only reached 61.0mm from hole (intended 220.0mm). Workspace limit?
+    [ep 5] settling to far-start [ 0.403 -0.219  0.139] ...  ready  tcp=[ 0.403 -0.059  0.139]  xy_dist=60.2mm  (intended 220.0mm)
+  [WARNING] Robot only reached 60.2mm from hole (intended 220.0mm). Workspace limit?
+{"method": "naive", "tag": "r220_a270", "ok": "0/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 37s
+    [ep 1] settling to far-start [ 0.559 -0.155  0.139] ...  ready  tcp=[ 0.45  -0.046  0.139]  xy_dist=66.4mm  (intended 220.0mm)
+  [WARNING] Robot only reached 66.4mm from hole (intended 220.0mm). Workspace limit?
+    [ep 2] settling to far-start [ 0.559 -0.155  0.139] ...  ready  tcp=[ 0.45  -0.046  0.139]  xy_dist=66.9mm  (intended 220.0mm)
+  [WARNING] Robot only reached 66.9mm from hole (intended 220.0mm). Workspace limit?
+    [ep 3] settling to far-start [ 0.559 -0.155  0.139] ...  ready  tcp=[ 0.45  -0.046  0.139]  xy_dist=66.4mm  (intended 220.0mm)
+  [WARNING] Robot only reached 66.4mm from hole (intended 220.0mm). Workspace limit?
+    [ep 4] settling to far-start [ 0.559 -0.155  0.139] ...  ready  tcp=[ 0.45  -0.047  0.139]  xy_dist=67.4mm  (intended 220.0mm)
+  [WARNING] Robot only reached 67.4mm from hole (intended 220.0mm). Workspace limit?
+    [ep 5] settling to far-start [ 0.559 -0.155  0.139] ...  ready  tcp=[ 0.451 -0.046  0.139]  xy_dist=67.1mm  (intended 220.0mm)
+  [WARNING] Robot only reached 67.1mm from hole (intended 220.0mm). Workspace limit?
+{"method": "naive", "tag": "r220_a315", "ok": "5/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 3s
+Exception ignored in: <function Renderer.__del__ at 0x72ed524577f0>
+Traceback (most recent call last):
+  File "/home/rewida/miniconda3/envs/equi/lib/python3.10/site-packages/mujoco/renderer.py", line 335, in __del__
+  File "/home/rewida/miniconda3/envs/equi/lib/python3.10/site-packages/mujoco/renderer.py", line 321, in close
+  File "/home/rewida/miniconda3/envs/equi/lib/python3.10/site-packages/mujoco/egl/__init__.py", line 129, in free
+TypeError: 'NoneType' object is not callable
+Exception ignored in: <function GLContext.__del__ at 0x72ed52456e60>
+Traceback (most recent call last):
+  File "/home/rewida/miniconda3/envs/equi/lib/python3.10/site-packages/mujoco/egl/__init__.py", line 138, in __del__
+  File "/home/rewida/miniconda3/envs/equi/lib/python3.10/site-packages/mujoco/egl/__init__.py", line 129, in free
+TypeError: 'NoneType' object is not callable
+Exception ignored in: <function Renderer.__del__ at 0x72ed524577f0>
+Traceback (most recent call last):
+  File "/home/rewida/miniconda3/envs/equi/lib/python3.10/site-packages/mujoco/renderer.py", line 335, in __del__
+  File "/home/rewida/miniconda3/envs/equi/lib/python3.10/site-packages/mujoco/renderer.py", line 321, in close
+  File "/home/rewida/miniconda3/envs/equi/lib/python3.10/site-packages/mujoco/egl/__init__.py", line 129, in free
+TypeError: 'NoneType' object is not callable
+Exception ignored in: <function GLContext.__del__ at 0x72ed52456e60>
+Traceback (most recent call last):
+  File "/home/rewida/miniconda3/envs/equi/lib/python3.10/site-packages/mujoco/egl/__init__.py", line 138, in __del__
+  File "/home/rewida/miniconda3/envs/equi/lib/python3.10/site-packages/mujoco/egl/__init__.py", line 129, in free
+TypeError: 'NoneType' object is not callable

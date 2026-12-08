@@ -1,0 +1,19 @@
+# large checkpoints — download separately
+ckpt/
+
+# large generated demo frames
+pih_canon/demo_frames.npz
+
+# local TeX installation
+.tex/
+
+# python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.venv*/
+*.egg-info/
+
+# editor / OS
+.DS_Store
+*.swp

@@ -1,0 +1,65 @@
+{
+ "configs": [
+  {
+   "tag": "ty-20cm",
+   "dx": 0,
+   "dy": -20,
+   "dth": 0,
+   "seed": 0,
+   "naive": {
+    "success": false,
+    "steps": 400
+   },
+   "state": {
+    "success": false,
+    "steps": 400
+   },
+   "ours": {
+    "success": true,
+    "steps": 284
+   }
+  },
+  {
+   "tag": "ty-10cm",
+   "dx": 0,
+   "dy": -10,
+   "dth": 0,
+   "seed": 1,
+   "naive": {
+    "success": false,
+    "steps": 400
+   },
+   "state": {
+    "success": false,
+    "steps": 400
+   },
+   "ours": {
+    "success": true,
+    "steps": 247
+   }
+  },
+  {
+   "tag": "ty+20cm",
+   "dx": 0,
+   "dy": 20,
+   "dth": 0,
+   "seed": 0,
+   "naive": {
+    "success": false,
+    "steps": 400
+   },
+   "state": {
+    "success": false,
+    "steps": 400
+   },
+   "ours": {
+    "success": true,
+    "steps": 263
+   }
+  }
+ ],
+ "id": {
+  "success": true,
+  "steps": 265
+ }
+}

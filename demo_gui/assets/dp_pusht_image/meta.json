@@ -1,0 +1,65 @@
+{
+ "configs": [
+  {
+   "tag": "rz+90",
+   "dx": 0,
+   "dy": 0,
+   "dth": 90,
+   "seed": 2,
+   "ours": {
+    "success": true,
+    "steps": 104
+   },
+   "naive": {
+    "success": false,
+    "steps": 300
+   },
+   "state": {
+    "success": false,
+    "steps": 300
+   }
+  },
+  {
+   "tag": "tx+100",
+   "dx": 100,
+   "dy": 0,
+   "dth": 0,
+   "seed": 2,
+   "ours": {
+    "success": true,
+    "steps": 98
+   },
+   "naive": {
+    "success": false,
+    "steps": 300
+   },
+   "state": {
+    "success": false,
+    "steps": 300
+   }
+  },
+  {
+   "tag": "rz+180",
+   "dx": 0,
+   "dy": 0,
+   "dth": 180,
+   "seed": 7,
+   "ours": {
+    "success": true,
+    "steps": 199
+   },
+   "naive": {
+    "success": false,
+    "steps": 300
+   },
+   "state": {
+    "success": false,
+    "steps": 300
+   }
+  }
+ ],
+ "id": {
+  "success": true,
+  "steps": 202
+ }
+}

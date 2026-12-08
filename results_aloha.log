@@ -1,0 +1,26 @@
+Loading weights from local directory
+transfer_cube | chunk 100 | 150 envs | cuda
+{"tag": "in_dist", "naive": "42/50 (r3.6)", "geowrap_state": "41/50 (r3.6)", "geowrap_oracle": "41/50 (r3.6)", "ik_p99_mm": 0.1, "prepos_err_rad": 0.009} | 26s
+{"tag": "tx-20cm", "naive": "2/50 (r0.2)", "geowrap_state": "1/50 (r0.7)", "geowrap_oracle": "12/50 (r1.9)", "ik_p99_mm": 47.7, "prepos_err_rad": 0.009} | 132s
+{"tag": "tx-10cm", "naive": "19/50 (r1.8)", "geowrap_state": "17/50 (r2.1)", "geowrap_oracle": "29/50 (r2.7)", "ik_p99_mm": 43.1, "prepos_err_rad": 0.009} | 75s
+{"tag": "tx+10cm", "naive": "31/50 (r2.6)", "geowrap_state": "3/50 (r1.0)", "geowrap_oracle": "15/50 (r2.1)", "ik_p99_mm": 198.4, "prepos_err_rad": 0.009} | 77s
+{"tag": "tx+20cm", "naive": "8/50 (r0.8)", "geowrap_state": "0/50 (r0.2)", "geowrap_oracle": "0/50 (r0.4)", "ik_p99_mm": 107.1, "prepos_err_rad": 0.009} | 73s
+{"tag": "ty-20cm", "naive": "3/50 (r0.3)", "geowrap_state": "0/50 (r0.8)", "geowrap_oracle": "31/50 (r2.9)", "ik_p99_mm": 0.1, "prepos_err_rad": 0.037} | 29s
+{"tag": "ty-10cm", "naive": "27/50 (r2.3)", "geowrap_state": "6/50 (r1.8)", "geowrap_oracle": "29/50 (r2.8)", "ik_p99_mm": 0.1, "prepos_err_rad": 0.033} | 29s
+{"tag": "ty+10cm", "naive": "18/50 (r2.0)", "geowrap_state": "15/50 (r1.3)", "geowrap_oracle": "27/50 (r2.4)", "ik_p99_mm": 0.1, "prepos_err_rad": 0.033} | 27s
+{"tag": "ty+20cm", "naive": "3/50 (r0.5)", "geowrap_state": "5/50 (r1.0)", "geowrap_oracle": "23/50 (r2.2)", "ik_p99_mm": 0.1, "prepos_err_rad": 0.037} | 29s
+{"tag": "tdiag+10", "naive": "13/50 (r1.5)", "geowrap_state": "0/50 (r0.0)", "geowrap_oracle": "0/50 (r0.0)", "ik_p99_mm": 164.8, "prepos_err_rad": 0.032} | 135s
+{"tag": "tdiag-10", "naive": "14/50 (r1.3)", "geowrap_state": "0/50 (r0.0)", "geowrap_oracle": "0/50 (r0.0)", "ik_p99_mm": 50.5, "prepos_err_rad": 0.032} | 133s
+Loading weights from local directory
+insertion | chunk 100 | 150 envs | cuda
+{"tag": "in_dist", "naive": "8/50 (r2.3)", "geowrap_state": "8/50 (r2.3)", "geowrap_oracle": "8/50 (r2.3)", "ik_p99_mm": 0.1, "prepos_err_rad": 0.009} | 38s
+{"tag": "tx-20cm", "naive": "0/50 (r0.0)", "geowrap_state": "0/50 (r0.0)", "geowrap_oracle": "2/50 (r0.4)", "ik_p99_mm": 79.1, "prepos_err_rad": 0.009} | 132s
+{"tag": "tx-10cm", "naive": "0/50 (r0.1)", "geowrap_state": "5/50 (r1.9)", "geowrap_oracle": "8/50 (r2.0)", "ik_p99_mm": 118.9, "prepos_err_rad": 0.009} | 46s
+{"tag": "tx+10cm", "naive": "1/50 (r0.3)", "geowrap_state": "5/50 (r1.9)", "geowrap_oracle": "7/50 (r1.9)", "ik_p99_mm": 155.5, "prepos_err_rad": 0.009} | 56s
+{"tag": "tx+20cm", "naive": "0/50 (r0.0)", "geowrap_state": "0/50 (r0.0)", "geowrap_oracle": "0/50 (r0.2)", "ik_p99_mm": 93.9, "prepos_err_rad": 0.009} | 111s
+{"tag": "ty-20cm", "naive": "0/50 (r0.0)", "geowrap_state": "0/50 (r0.0)", "geowrap_oracle": "0/50 (r0.2)", "ik_p99_mm": 5.7, "prepos_err_rad": 0.037} | 42s
+{"tag": "ty-10cm", "naive": "6/50 (r0.8)", "geowrap_state": "0/50 (r0.0)", "geowrap_oracle": "0/50 (r0.0)", "ik_p99_mm": 13.9, "prepos_err_rad": 0.033} | 87s
+{"tag": "ty+10cm", "naive": "3/50 (r0.5)", "geowrap_state": "0/50 (r0.0)", "geowrap_oracle": "0/50 (r0.0)", "ik_p99_mm": 0.1, "prepos_err_rad": 0.033} | 34s
+{"tag": "ty+20cm", "naive": "0/50 (r0.0)", "geowrap_state": "0/50 (r0.0)", "geowrap_oracle": "0/50 (r0.0)", "ik_p99_mm": 0.1, "prepos_err_rad": 0.037} | 34s
+{"tag": "tdiag+10", "naive": "0/50 (r0.1)", "geowrap_state": "0/50 (r0.0)", "geowrap_oracle": "0/50 (r0.0)", "ik_p99_mm": 156.8, "prepos_err_rad": 0.032} | 143s
+{"tag": "tdiag-10", "naive": "0/50 (r0.1)", "geowrap_state": "0/50 (r0.1)", "geowrap_oracle": "0/50 (r0.0)", "ik_p99_mm": 225.7, "prepos_err_rad": 0.032} | 211s

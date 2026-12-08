@@ -1,0 +1,20 @@
+Loading weights from local directory
+{"tag": "in_dist", "accept": 0.95, "naive": "16/20 (0.98)", "geowrap_state": "14/20 (0.99)", "geowrap_image": "10/20 (0.92)"} | 42s
+{"tag": "tx-100", "accept": 0.54, "naive": "0/20 (0.31)", "geowrap_state": "0/20 (0.33)", "geowrap_image": "14/20 (0.91)"} | 46s
+{"tag": "tx-60", "accept": 0.87, "naive": "0/20 (0.33)", "geowrap_state": "9/20 (0.90)", "geowrap_image": "10/20 (0.94)"} | 46s
+{"tag": "tx+60", "accept": 0.87, "naive": "0/20 (0.37)", "geowrap_state": "5/20 (0.95)", "geowrap_image": "14/20 (0.95)"} | 45s
+{"tag": "tx+100", "accept": 0.54, "naive": "0/20 (0.24)", "geowrap_state": "0/20 (0.37)", "geowrap_image": "9/20 (0.91)"} | 47s
+{"tag": "ty-100", "accept": 0.91, "naive": "0/20 (0.20)", "geowrap_state": "0/20 (0.34)", "geowrap_image": "14/20 (0.94)"} | 46s
+{"tag": "ty-60", "accept": 1.0, "naive": "0/20 (0.37)", "geowrap_state": "7/20 (0.87)", "geowrap_image": "12/20 (0.90)"} | 45s
+{"tag": "ty+60", "accept": 0.71, "naive": "0/20 (0.38)", "geowrap_state": "5/20 (0.90)", "geowrap_image": "9/20 (0.94)"} | 46s
+{"tag": "ty+100", "accept": 0.56, "naive": "0/20 (0.34)", "geowrap_state": "0/20 (0.20)", "geowrap_image": "11/20 (0.92)"} | 46s
+{"tag": "rz+45", "accept": 0.87, "naive": "0/20 (0.40)", "geowrap_state": "0/20 (0.18)", "geowrap_image": "11/20 (0.91)"} | 46s
+{"tag": "rz+90", "accept": 0.95, "naive": "0/20 (0.36)", "geowrap_state": "0/20 (0.06)", "geowrap_image": "12/20 (0.97)"} | 46s
+{"tag": "rz+135", "accept": 0.87, "naive": "0/20 (0.32)", "geowrap_state": "0/20 (0.08)", "geowrap_image": "3/20 (0.90)"} | 47s
+{"tag": "rz+180", "accept": 0.95, "naive": "0/20 (0.17)", "geowrap_state": "0/20 (0.06)", "geowrap_image": "13/20 (0.99)"} | 46s
+{"tag": "rz+225", "accept": 0.87, "naive": "0/20 (0.31)", "geowrap_state": "0/20 (0.08)", "geowrap_image": "9/20 (0.97)"} | 47s
+{"tag": "rz+270", "accept": 0.95, "naive": "0/20 (0.33)", "geowrap_state": "0/20 (0.07)", "geowrap_image": "9/20 (0.96)"} | 47s
+{"tag": "rz+315", "accept": 0.87, "naive": "0/20 (0.46)", "geowrap_state": "0/20 (0.16)", "geowrap_image": "5/20 (0.90)"} | 47s
+{"tag": "rz90_tx+60", "accept": 1.0, "naive": "0/20 (0.23)", "geowrap_state": "0/20 (0.05)", "geowrap_image": "11/20 (0.90)"} | 46s
+{"tag": "rz180_ty-60", "accept": 0.71, "naive": "0/20 (0.21)", "geowrap_state": "0/20 (0.10)", "geowrap_image": "9/20 (0.97)"} | 47s
+{"tag": "rz270_diag", "accept": 0.91, "naive": "0/20 (0.43)", "geowrap_state": "0/20 (0.09)", "geowrap_image": "10/20 (0.93)"} | 47s

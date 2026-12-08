@@ -1,0 +1,725 @@
+/home/rewida/miniconda3/envs/equi/lib/python3.10/site-packages/gymnasium/spaces/box.py:235: UserWarning: [33mWARN: Box low's precision lowered by casting to float32, current low.dtype=float64[0m
+  gym.logger.warn(
+/home/rewida/miniconda3/envs/equi/lib/python3.10/site-packages/gymnasium/spaces/box.py:305: UserWarning: [33mWARN: Box high's precision lowered by casting to float32, current high.dtype=float64[0m
+  gym.logger.warn(
+    [ep 1] settling to far-start [0.553 0.101 0.139] ...  ready  tcp=[0.455 0.053 0.139]  xy_dist=73.6mm  (intended 180.3mm)
+  [WARNING] Robot only reached 73.6mm from hole (intended 180.3mm). Workspace limit?
+  [WARNING] TCP is 109mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 52.3  51.7 119.7] mm  dist=140.5mm
+  [start_align] scale   = 1.000
+    [ep 2] settling to far-start [0.553 0.101 0.139] ...  ready  tcp=[0.455 0.052 0.139]  xy_dist=72.8mm  (intended 180.3mm)
+  [WARNING] Robot only reached 72.8mm from hole (intended 180.3mm). Workspace limit?
+  [WARNING] TCP is 110mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 52.   51.  119.7] mm  dist=140.1mm
+  [start_align] scale   = 1.000
+    [ep 3] settling to far-start [0.553 0.101 0.139] ...  ready  tcp=[0.455 0.052 0.139]  xy_dist=73.3mm  (intended 180.3mm)
+  [WARNING] Robot only reached 73.3mm from hole (intended 180.3mm). Workspace limit?
+  [WARNING] TCP is 109mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 52.3  51.3 119.7] mm  dist=140.3mm
+  [start_align] scale   = 1.000
+    [ep 4] settling to far-start [0.553 0.101 0.139] ...  ready  tcp=[0.455 0.053 0.139]  xy_dist=73.4mm  (intended 180.3mm)
+  [WARNING] Robot only reached 73.4mm from hole (intended 180.3mm). Workspace limit?
+  [WARNING] TCP is 109mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 52.   51.9 119.7] mm  dist=140.4mm
+  [start_align] scale   = 1.000
+    [ep 5] settling to far-start [0.553 0.101 0.139] ...  ready  tcp=[0.454 0.054 0.139]  xy_dist=73.5mm  (intended 180.3mm)
+  [WARNING] Robot only reached 73.5mm from hole (intended 180.3mm). Workspace limit?
+  [WARNING] TCP is 109mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 51.2  52.7 119.7] mm  dist=140.5mm
+  [start_align] scale   = 1.000
+{"method": "state+raw", "tag": "train", "ok": "5/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 8s
+    [ep 1] settling to far-start [0.503 0.001 0.139] ...  ready  tcp=[0.45  0.001 0.139]  xy_dist=47.3mm  (intended 100.0mm)
+  [WARNING] Robot only reached 47.3mm from hole (intended 100.0mm). Workspace limit?
+  [WARNING] TCP is 53mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 47.3   0.  119.5] mm  dist=128.5mm
+  [start_align] scale   = 1.000
+    [ep 2] settling to far-start [0.503 0.001 0.139] ...  ready  tcp=[0.451 0.001 0.139]  xy_dist=47.6mm  (intended 100.0mm)
+  [WARNING] Robot only reached 47.6mm from hole (intended 100.0mm). Workspace limit?
+  [WARNING] TCP is 52mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 47.6   0.  119.5] mm  dist=128.7mm
+  [start_align] scale   = 1.000
+    [ep 3] settling to far-start [0.503 0.001 0.139] ...  ready  tcp=[0.451 0.001 0.139]  xy_dist=47.6mm  (intended 100.0mm)
+  [WARNING] Robot only reached 47.6mm from hole (intended 100.0mm). Workspace limit?
+  [WARNING] TCP is 52mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 47.6   0.  119.5] mm  dist=128.6mm
+  [start_align] scale   = 1.000
+    [ep 4] settling to far-start [0.503 0.001 0.139] ...  ready  tcp=[0.451 0.001 0.139]  xy_dist=48.3mm  (intended 100.0mm)
+  [WARNING] Robot only reached 48.3mm from hole (intended 100.0mm). Workspace limit?
+  [WARNING] TCP is 52mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 48.3   0.  119.5] mm  dist=128.9mm
+  [start_align] scale   = 1.000
+    [ep 5] settling to far-start [0.503 0.001 0.139] ...  ready  tcp=[0.45  0.001 0.139]  xy_dist=47.3mm  (intended 100.0mm)
+  [WARNING] Robot only reached 47.3mm from hole (intended 100.0mm). Workspace limit?
+  [WARNING] TCP is 53mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 47.3   0.  119.5] mm  dist=128.5mm
+  [start_align] scale   = 1.000
+{"method": "state+raw", "tag": "r100_a000", "ok": "0/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 59s
+    [ep 1] settling to far-start [0.474 0.072 0.139] ...  ready  tcp=[0.454 0.053 0.139]  xy_dist=73.3mm  (intended 100.0mm)
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 51.4  52.3 119.7] mm  dist=140.4mm
+  [start_align] scale   = 1.000
+    [ep 2] settling to far-start [0.474 0.072 0.139] ...  ready  tcp=[0.454 0.054 0.139]  xy_dist=73.2mm  (intended 100.0mm)
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 51.   52.6 119.7] mm  dist=140.3mm
+  [start_align] scale   = 1.000
+    [ep 3] settling to far-start [0.474 0.072 0.139] ...  ready  tcp=[0.455 0.053 0.139]  xy_dist=74.2mm  (intended 100.0mm)
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 52.5  52.4 119.7] mm  dist=140.8mm
+  [start_align] scale   = 1.000
+    [ep 4] settling to far-start [0.474 0.072 0.139] ...  ready  tcp=[0.455 0.054 0.139]  xy_dist=74.0mm  (intended 100.0mm)
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 51.7  52.9 119.7] mm  dist=140.7mm
+  [start_align] scale   = 1.000
+    [ep 5] settling to far-start [0.474 0.072 0.139] ...  ready  tcp=[0.454 0.054 0.139]  xy_dist=73.8mm  (intended 100.0mm)
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 51.3  53.  119.7] mm  dist=140.6mm
+  [start_align] scale   = 1.000
+{"method": "state+raw", "tag": "r100_a045", "ok": "4/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 19s
+    [ep 1] settling to far-start [0.403 0.101 0.139] ...  ready  tcp=[0.403 0.059 0.139]  xy_dist=58.0mm  (intended 100.0mm)
+  [WARNING] Robot only reached 58.0mm from hole (intended 100.0mm). Workspace limit?
+  [WARNING] TCP is 42mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ -0.   58.  119.9] mm  dist=133.2mm
+  [start_align] scale   = 1.000
+    [ep 2] settling to far-start [0.403 0.101 0.139] ...  ready  tcp=[0.403 0.06  0.139]  xy_dist=58.6mm  (intended 100.0mm)
+  [WARNING] Robot only reached 58.6mm from hole (intended 100.0mm). Workspace limit?
+  [WARNING] TCP is 41mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ -0.   58.6 119.9] mm  dist=133.4mm
+  [start_align] scale   = 1.000
+    [ep 3] settling to far-start [0.403 0.101 0.139] ...  ready  tcp=[0.403 0.06  0.139]  xy_dist=58.5mm  (intended 100.0mm)
+  [WARNING] Robot only reached 58.5mm from hole (intended 100.0mm). Workspace limit?
+  [WARNING] TCP is 41mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ -0.   58.5 119.9] mm  dist=133.4mm
+  [start_align] scale   = 1.000
+    [ep 4] settling to far-start [0.403 0.101 0.139] ...  ready  tcp=[0.403 0.059 0.139]  xy_dist=58.0mm  (intended 100.0mm)
+  [WARNING] Robot only reached 58.0mm from hole (intended 100.0mm). Workspace limit?
+  [WARNING] TCP is 42mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ -0.   58.  119.9] mm  dist=133.2mm
+  [start_align] scale   = 1.000
+    [ep 5] settling to far-start [0.403 0.101 0.139] ...  ready  tcp=[0.403 0.06  0.139]  xy_dist=59.2mm  (intended 100.0mm)
+  [WARNING] Robot only reached 59.2mm from hole (intended 100.0mm). Workspace limit?
+  [WARNING] TCP is 41mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ -0.   59.2 119.9] mm  dist=133.7mm
+  [start_align] scale   = 1.000
+{"method": "state+raw", "tag": "r100_a090", "ok": "3/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 28s
+    [ep 1] settling to far-start [0.332 0.072 0.139] ...  ready  tcp=[0.333 0.071 0.139]  xy_dist=99.1mm  (intended 100.0mm)
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-70.1  70.  120.1] mm  dist=155.7mm
+  [start_align] scale   = 1.000
+    [ep 2] settling to far-start [0.332 0.072 0.139] ...  ready  tcp=[0.333 0.071 0.139]  xy_dist=99.1mm  (intended 100.0mm)
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-70.1  70.  120.1] mm  dist=155.7mm
+  [start_align] scale   = 1.000
+    [ep 3] settling to far-start [0.332 0.072 0.139] ...  ready  tcp=[0.333 0.071 0.139]  xy_dist=99.1mm  (intended 100.0mm)
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-70.1  70.1 120.1] mm  dist=155.7mm
+  [start_align] scale   = 1.000
+    [ep 4] settling to far-start [0.332 0.072 0.139] ...  ready  tcp=[0.333 0.071 0.139]  xy_dist=99.1mm  (intended 100.0mm)
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-70.   70.1 120.1] mm  dist=155.7mm
+  [start_align] scale   = 1.000
+    [ep 5] settling to far-start [0.332 0.072 0.139] ...  ready  tcp=[0.333 0.071 0.139]  xy_dist=99.1mm  (intended 100.0mm)
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-70.1  70.  120.1] mm  dist=155.7mm
+  [start_align] scale   = 1.000
+{"method": "state+raw", "tag": "r100_a135", "ok": "0/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 58s
+    [ep 1] settling to far-start [0.303 0.001 0.139] ...  ready  tcp=[0.384 0.001 0.129]  xy_dist=19.1mm  (intended 100.0mm)
+  [WARNING] Robot only reached 19.1mm from hole (intended 100.0mm). Workspace limit?
+  [WARNING] TCP is 82mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-19.1   0.  110.1] mm  dist=111.8mm
+  [start_align] scale   = 1.000
+    [ep 2] settling to far-start [0.303 0.001 0.139] ...  ready  tcp=[0.355 0.001 0.139]  xy_dist=47.5mm  (intended 100.0mm)
+  [WARNING] Robot only reached 47.5mm from hole (intended 100.0mm). Workspace limit?
+  [WARNING] TCP is 52mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-47.5   0.  119.5] mm  dist=128.6mm
+  [start_align] scale   = 1.000
+    [ep 3] settling to far-start [0.303 0.001 0.139] ...  ready  tcp=[0.356 0.001 0.138]  xy_dist=47.4mm  (intended 100.0mm)
+  [WARNING] Robot only reached 47.4mm from hole (intended 100.0mm). Workspace limit?
+  [WARNING] TCP is 53mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-47.4   0.  119.5] mm  dist=128.5mm
+  [start_align] scale   = 1.000
+    [ep 4] settling to far-start [0.303 0.001 0.139] ...  ready  tcp=[0.356 0.001 0.138]  xy_dist=47.2mm  (intended 100.0mm)
+  [WARNING] Robot only reached 47.2mm from hole (intended 100.0mm). Workspace limit?
+  [WARNING] TCP is 53mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-47.2   0.  119.5] mm  dist=128.5mm
+  [start_align] scale   = 1.000
+    [ep 5] settling to far-start [0.303 0.001 0.139] ...  ready  tcp=[0.355 0.001 0.139]  xy_dist=47.6mm  (intended 100.0mm)
+  [WARNING] Robot only reached 47.6mm from hole (intended 100.0mm). Workspace limit?
+  [WARNING] TCP is 52mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-47.6   0.  119.5] mm  dist=128.7mm
+  [start_align] scale   = 1.000
+{"method": "state+raw", "tag": "r100_a180", "ok": "0/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 59s
+    [ep 1] settling to far-start [ 0.332 -0.07   0.139] ...  ready  tcp=[ 0.333 -0.069  0.139]  xy_dist=99.1mm  (intended 100.0mm)
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-70.1 -70.  120.1] mm  dist=155.7mm
+  [start_align] scale   = 1.000
+    [ep 2] settling to far-start [ 0.332 -0.07   0.139] ...  ready  tcp=[ 0.333 -0.069  0.139]  xy_dist=99.1mm  (intended 100.0mm)
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-70.1 -70.  120.1] mm  dist=155.7mm
+  [start_align] scale   = 1.000
+    [ep 3] settling to far-start [ 0.332 -0.07   0.139] ...  ready  tcp=[ 0.333 -0.069  0.139]  xy_dist=99.1mm  (intended 100.0mm)
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-70.1 -70.1 120.1] mm  dist=155.7mm
+  [start_align] scale   = 1.000
+    [ep 4] settling to far-start [ 0.332 -0.07   0.139] ...  ready  tcp=[ 0.333 -0.069  0.139]  xy_dist=99.1mm  (intended 100.0mm)
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-70.1 -70.  120.1] mm  dist=155.7mm
+  [start_align] scale   = 1.000
+    [ep 5] settling to far-start [ 0.332 -0.07   0.139] ...  ready  tcp=[ 0.333 -0.069  0.139]  xy_dist=99.1mm  (intended 100.0mm)
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-70.2 -70.  120.1] mm  dist=155.7mm
+  [start_align] scale   = 1.000
+{"method": "state+raw", "tag": "r100_a225", "ok": "0/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 60s
+    [ep 1] settling to far-start [ 0.403 -0.099  0.139] ...  ready  tcp=[ 0.403 -0.059  0.139]  xy_dist=60.0mm  (intended 100.0mm)
+  [WARNING] Robot only reached 60.0mm from hole (intended 100.0mm). Workspace limit?
+  [WARNING] TCP is 40mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ -0.  -60.  119.9] mm  dist=134.0mm
+  [start_align] scale   = 1.000
+    [ep 2] settling to far-start [ 0.403 -0.099  0.139] ...  ready  tcp=[ 0.403 -0.058  0.139]  xy_dist=59.2mm  (intended 100.0mm)
+  [WARNING] Robot only reached 59.2mm from hole (intended 100.0mm). Workspace limit?
+  [WARNING] TCP is 41mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ -0.  -59.2 119.9] mm  dist=133.7mm
+  [start_align] scale   = 1.000
+    [ep 3] settling to far-start [ 0.403 -0.099  0.139] ...  ready  tcp=[ 0.403 -0.06   0.139]  xy_dist=60.8mm  (intended 100.0mm)
+  [WARNING] TCP is 39mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ -0.  -60.8 119.9] mm  dist=134.4mm
+  [start_align] scale   = 1.000
+    [ep 4] settling to far-start [ 0.403 -0.099  0.139] ...  ready  tcp=[ 0.403 -0.059  0.139]  xy_dist=59.8mm  (intended 100.0mm)
+  [WARNING] Robot only reached 59.8mm from hole (intended 100.0mm). Workspace limit?
+  [WARNING] TCP is 40mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ -0.  -59.8 119.9] mm  dist=134.0mm
+  [start_align] scale   = 1.000
+    [ep 5] settling to far-start [ 0.403 -0.099  0.139] ...  ready  tcp=[ 0.403 -0.059  0.139]  xy_dist=59.7mm  (intended 100.0mm)
+  [WARNING] Robot only reached 59.7mm from hole (intended 100.0mm). Workspace limit?
+  [WARNING] TCP is 40mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ -0.  -59.7 119.9] mm  dist=133.9mm
+  [start_align] scale   = 1.000
+{"method": "state+raw", "tag": "r100_a270", "ok": "0/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 58s
+    [ep 1] settling to far-start [ 0.474 -0.07   0.139] ...  ready  tcp=[ 0.451 -0.046  0.139]  xy_dist=67.2mm  (intended 100.0mm)
+  [WARNING] TCP is 33mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 47.6 -47.5 119.5] mm  dist=137.1mm
+  [start_align] scale   = 1.000
+    [ep 2] settling to far-start [ 0.474 -0.07   0.139] ...  ready  tcp=[ 0.451 -0.047  0.139]  xy_dist=67.7mm  (intended 100.0mm)
+  [WARNING] TCP is 32mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 47.9 -47.9 119.5] mm  dist=137.4mm
+  [start_align] scale   = 1.000
+    [ep 3] settling to far-start [ 0.474 -0.07   0.139] ...  ready  tcp=[ 0.45  -0.046  0.139]  xy_dist=66.9mm  (intended 100.0mm)
+  [WARNING] TCP is 33mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 47.1 -47.5 119.5] mm  dist=137.0mm
+  [start_align] scale   = 1.000
+    [ep 4] settling to far-start [ 0.474 -0.07   0.139] ...  ready  tcp=[ 0.45  -0.047  0.139]  xy_dist=67.7mm  (intended 100.0mm)
+  [WARNING] TCP is 32mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 47.5 -48.3 119.5] mm  dist=137.4mm
+  [start_align] scale   = 1.000
+    [ep 5] settling to far-start [ 0.474 -0.07   0.139] ...  ready  tcp=[ 0.45  -0.047  0.139]  xy_dist=67.1mm  (intended 100.0mm)
+  [WARNING] TCP is 33mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 47.3 -47.6 119.5] mm  dist=137.1mm
+  [start_align] scale   = 1.000
+{"method": "state+raw", "tag": "r100_a315", "ok": "0/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 58s
+    [ep 1] settling to far-start [0.563 0.001 0.139] ...  ready  tcp=[0.451 0.001 0.139]  xy_dist=48.0mm  (intended 160.0mm)
+  [WARNING] Robot only reached 48.0mm from hole (intended 160.0mm). Workspace limit?
+  [WARNING] TCP is 112mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 48.    0.  119.5] mm  dist=128.8mm
+  [start_align] scale   = 1.000
+    [ep 2] settling to far-start [0.563 0.001 0.139] ...  ready  tcp=[0.417 0.001 0.124]  xy_dist=13.7mm  (intended 160.0mm)
+  [WARNING] Robot only reached 13.7mm from hole (intended 160.0mm). Workspace limit?
+  [WARNING] TCP is 147mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 13.7   0.2 104.9] mm  dist=105.8mm
+  [start_align] scale   = 1.000
+    [ep 3] settling to far-start [0.563 0.001 0.139] ...  ready  tcp=[0.422 0.001 0.129]  xy_dist=18.6mm  (intended 160.0mm)
+  [WARNING] Robot only reached 18.6mm from hole (intended 160.0mm). Workspace limit?
+  [WARNING] TCP is 142mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 18.6  -0.  109.9] mm  dist=111.5mm
+  [start_align] scale   = 1.000
+    [ep 4] settling to far-start [0.563 0.001 0.139] ...  ready  tcp=[0.451 0.001 0.139]  xy_dist=47.9mm  (intended 160.0mm)
+  [WARNING] Robot only reached 47.9mm from hole (intended 160.0mm). Workspace limit?
+  [WARNING] TCP is 112mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 47.9   0.  119.5] mm  dist=128.8mm
+  [start_align] scale   = 1.000
+    [ep 5] settling to far-start [0.563 0.001 0.139] ...  ready  tcp=[0.45  0.001 0.139]  xy_dist=47.3mm  (intended 160.0mm)
+  [WARNING] Robot only reached 47.3mm from hole (intended 160.0mm). Workspace limit?
+  [WARNING] TCP is 113mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 47.3   0.  119.5] mm  dist=128.5mm
+  [start_align] scale   = 1.000
+{"method": "state+raw", "tag": "r160_a000", "ok": "0/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 60s
+    [ep 1] settling to far-start [0.516 0.114 0.139] ...  ready  tcp=[0.454 0.052 0.139]  xy_dist=72.7mm  (intended 160.0mm)
+  [WARNING] Robot only reached 72.7mm from hole (intended 160.0mm). Workspace limit?
+  [WARNING] TCP is 87mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 51.5  51.3 119.7] mm  dist=140.0mm
+  [start_align] scale   = 1.000
+    [ep 2] settling to far-start [0.516 0.114 0.139] ...  ready  tcp=[0.455 0.053 0.139]  xy_dist=73.6mm  (intended 160.0mm)
+  [WARNING] Robot only reached 73.6mm from hole (intended 160.0mm). Workspace limit?
+  [WARNING] TCP is 86mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 51.7  52.4 119.7] mm  dist=140.5mm
+  [start_align] scale   = 1.000
+    [ep 3] settling to far-start [0.516 0.114 0.139] ...  ready  tcp=[0.455 0.054 0.139]  xy_dist=74.2mm  (intended 160.0mm)
+  [WARNING] Robot only reached 74.2mm from hole (intended 160.0mm). Workspace limit?
+  [WARNING] TCP is 86mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 52.5  52.5 119.7] mm  dist=140.9mm
+  [start_align] scale   = 1.000
+    [ep 4] settling to far-start [0.516 0.114 0.139] ...  ready  tcp=[0.455 0.053 0.139]  xy_dist=73.5mm  (intended 160.0mm)
+  [WARNING] Robot only reached 73.5mm from hole (intended 160.0mm). Workspace limit?
+  [WARNING] TCP is 87mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 51.8  52.2 119.7] mm  dist=140.5mm
+  [start_align] scale   = 1.000
+    [ep 5] settling to far-start [0.516 0.114 0.139] ...  ready  tcp=[0.455 0.053 0.139]  xy_dist=73.4mm  (intended 160.0mm)
+  [WARNING] Robot only reached 73.4mm from hole (intended 160.0mm). Workspace limit?
+  [WARNING] TCP is 87mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 52.   51.7 119.7] mm  dist=140.4mm
+  [start_align] scale   = 1.000
+{"method": "state+raw", "tag": "r160_a045", "ok": "5/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 7s
+    [ep 1] settling to far-start [0.403 0.161 0.139] ...  ready  tcp=[0.403 0.06  0.139]  xy_dist=58.9mm  (intended 160.0mm)
+  [WARNING] Robot only reached 58.9mm from hole (intended 160.0mm). Workspace limit?
+  [WARNING] TCP is 101mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ -0.   58.9 119.9] mm  dist=133.6mm
+  [start_align] scale   = 1.000
+    [ep 2] settling to far-start [0.403 0.161 0.139] ...  ready  tcp=[0.403 0.06  0.139]  xy_dist=59.0mm  (intended 160.0mm)
+  [WARNING] Robot only reached 59.0mm from hole (intended 160.0mm). Workspace limit?
+  [WARNING] TCP is 101mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ -0.   59.  119.9] mm  dist=133.6mm
+  [start_align] scale   = 1.000
+    [ep 3] settling to far-start [0.403 0.161 0.139] ...  ready  tcp=[0.402 0.006 0.116]  xy_dist=5.1mm  (intended 160.0mm)
+  [WARNING] Robot only reached 5.1mm from hole (intended 160.0mm). Workspace limit?
+  [WARNING] TCP is 157mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-0.5  5.1 96.8] mm  dist=97.0mm
+  [start_align] scale   = 1.000
+    [ep 4] settling to far-start [0.403 0.161 0.139] ...  ready  tcp=[0.402 0.006 0.116]  xy_dist=5.2mm  (intended 160.0mm)
+  [WARNING] Robot only reached 5.2mm from hole (intended 160.0mm). Workspace limit?
+  [WARNING] TCP is 157mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-0.6  5.1 96.7] mm  dist=96.9mm
+  [start_align] scale   = 1.000
+    [ep 5] settling to far-start [0.403 0.161 0.139] ...  ready  tcp=[0.403 0.059 0.139]  xy_dist=58.5mm  (intended 160.0mm)
+  [WARNING] Robot only reached 58.5mm from hole (intended 160.0mm). Workspace limit?
+  [WARNING] TCP is 102mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ -0.   58.5 119.9] mm  dist=133.4mm
+  [start_align] scale   = 1.000
+{"method": "state+raw", "tag": "r160_a090", "ok": "3/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 26s
+    [ep 1] settling to far-start [0.29  0.114 0.139] ...  ready  tcp=[0.291 0.114 0.139]  xy_dist=159.1mm  (intended 160.0mm)
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-112.5  112.5  120.1] mm  dist=199.3mm
+  [start_align] scale   = 1.000
+    [ep 2] settling to far-start [0.29  0.114 0.139] ...  ready  tcp=[0.291 0.113 0.139]  xy_dist=159.1mm  (intended 160.0mm)
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-112.5  112.5  120.1] mm  dist=199.3mm
+  [start_align] scale   = 1.000
+    [ep 3] settling to far-start [0.29  0.114 0.139] ...  ready  tcp=[0.29  0.113 0.139]  xy_dist=159.1mm  (intended 160.0mm)
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-112.5  112.5  120.1] mm  dist=199.3mm
+  [start_align] scale   = 1.000
+    [ep 4] settling to far-start [0.29  0.114 0.139] ...  ready  tcp=[0.291 0.114 0.139]  xy_dist=159.1mm  (intended 160.0mm)
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-112.5  112.5  120.1] mm  dist=199.3mm
+  [start_align] scale   = 1.000
+    [ep 5] settling to far-start [0.29  0.114 0.139] ...  ready  tcp=[0.29  0.113 0.139]  xy_dist=159.1mm  (intended 160.0mm)
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-112.5  112.5  120.1] mm  dist=199.3mm
+  [start_align] scale   = 1.000
+{"method": "state+raw", "tag": "r160_a135", "ok": "0/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 52s
+    [ep 1] settling to far-start [0.243 0.001 0.139] ...  ready  tcp=[0.355 0.001 0.139]  xy_dist=47.6mm  (intended 160.0mm)
+  [WARNING] Robot only reached 47.6mm from hole (intended 160.0mm). Workspace limit?
+  [WARNING] TCP is 112mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-47.6   0.  119.5] mm  dist=128.7mm
+  [start_align] scale   = 1.000
+    [ep 2] settling to far-start [0.243 0.001 0.139] ...  ready  tcp=[0.384 0.001 0.129]  xy_dist=19.0mm  (intended 160.0mm)
+  [WARNING] Robot only reached 19.0mm from hole (intended 160.0mm). Workspace limit?
+  [WARNING] TCP is 141mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-1.900e+01  1.000e-01  1.101e+02] mm  dist=111.7mm
+  [start_align] scale   = 1.000
+    [ep 3] settling to far-start [0.243 0.001 0.139] ...  ready  tcp=[0.385 0.001 0.129]  xy_dist=18.4mm  (intended 160.0mm)
+  [WARNING] Robot only reached 18.4mm from hole (intended 160.0mm). Workspace limit?
+  [WARNING] TCP is 142mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-18.4   0.  110.1] mm  dist=111.7mm
+  [start_align] scale   = 1.000
+    [ep 4] settling to far-start [0.243 0.001 0.139] ...  ready  tcp=[0.385 0.001 0.129]  xy_dist=18.3mm  (intended 160.0mm)
+  [WARNING] Robot only reached 18.3mm from hole (intended 160.0mm). Workspace limit?
+  [WARNING] TCP is 142mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-18.3   0.  110.1] mm  dist=111.6mm
+  [start_align] scale   = 1.000
+    [ep 5] settling to far-start [0.243 0.001 0.139] ...  ready  tcp=[0.385 0.001 0.129]  xy_dist=18.4mm  (intended 160.0mm)
+  [WARNING] Robot only reached 18.4mm from hole (intended 160.0mm). Workspace limit?
+  [WARNING] TCP is 142mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-18.4   0.  110.1] mm  dist=111.6mm
+  [start_align] scale   = 1.000
+{"method": "state+raw", "tag": "r160_a180", "ok": "0/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 48s
+    [ep 1] settling to far-start [ 0.29  -0.112  0.139] ...  ready  tcp=[ 0.29  -0.111  0.139]  xy_dist=159.1mm  (intended 160.0mm)
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-112.6 -112.4  120.1] mm  dist=199.3mm
+  [start_align] scale   = 1.000
+    [ep 2] settling to far-start [ 0.29  -0.112  0.139] ...  ready  tcp=[ 0.29  -0.111  0.139]  xy_dist=159.1mm  (intended 160.0mm)
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-112.6 -112.4  120.1] mm  dist=199.4mm
+  [start_align] scale   = 1.000
+    [ep 3] settling to far-start [ 0.29  -0.112  0.139] ...  ready  tcp=[ 0.29  -0.111  0.139]  xy_dist=159.1mm  (intended 160.0mm)
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-112.6 -112.5  120.1] mm  dist=199.4mm
+  [start_align] scale   = 1.000
+    [ep 4] settling to far-start [ 0.29  -0.112  0.139] ...  ready  tcp=[ 0.29  -0.111  0.139]  xy_dist=159.1mm  (intended 160.0mm)
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-112.6 -112.4  120.1] mm  dist=199.3mm
+  [start_align] scale   = 1.000
+    [ep 5] settling to far-start [ 0.29  -0.112  0.139] ...  ready  tcp=[ 0.29  -0.111  0.139]  xy_dist=159.1mm  (intended 160.0mm)
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-112.6 -112.5  120.1] mm  dist=199.4mm
+  [start_align] scale   = 1.000
+{"method": "state+raw", "tag": "r160_a225", "ok": "0/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 46s
+    [ep 1] settling to far-start [ 0.403 -0.159  0.139] ...  ready  tcp=[ 0.403 -0.06   0.139]  xy_dist=60.8mm  (intended 160.0mm)
+  [WARNING] Robot only reached 60.8mm from hole (intended 160.0mm). Workspace limit?
+  [WARNING] TCP is 99mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ -0.  -60.8 119.9] mm  dist=134.4mm
+  [start_align] scale   = 1.000
+    [ep 2] settling to far-start [ 0.403 -0.159  0.139] ...  ready  tcp=[ 0.403 -0.059  0.139]  xy_dist=60.4mm  (intended 160.0mm)
+  [WARNING] Robot only reached 60.4mm from hole (intended 160.0mm). Workspace limit?
+  [WARNING] TCP is 100mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ -0.  -60.4 119.9] mm  dist=134.2mm
+  [start_align] scale   = 1.000
+    [ep 3] settling to far-start [ 0.403 -0.159  0.139] ...  ready  tcp=[ 0.403 -0.058  0.139]  xy_dist=59.5mm  (intended 160.0mm)
+  [WARNING] Robot only reached 59.5mm from hole (intended 160.0mm). Workspace limit?
+  [WARNING] TCP is 101mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ -0.  -59.5 119.9] mm  dist=133.8mm
+  [start_align] scale   = 1.000
+    [ep 4] settling to far-start [ 0.403 -0.159  0.139] ...  ready  tcp=[ 0.403 -0.06   0.139]  xy_dist=60.7mm  (intended 160.0mm)
+  [WARNING] Robot only reached 60.7mm from hole (intended 160.0mm). Workspace limit?
+  [WARNING] TCP is 99mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ -0.  -60.7 119.9] mm  dist=134.4mm
+  [start_align] scale   = 1.000
+    [ep 5] settling to far-start [ 0.403 -0.159  0.139] ...  ready  tcp=[ 0.403 -0.059  0.139]  xy_dist=60.2mm  (intended 160.0mm)
+  [WARNING] Robot only reached 60.2mm from hole (intended 160.0mm). Workspace limit?
+  [WARNING] TCP is 100mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ -0.  -60.2 119.9] mm  dist=134.2mm
+  [start_align] scale   = 1.000
+{"method": "state+raw", "tag": "r160_a270", "ok": "0/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 45s
+    [ep 1] settling to far-start [ 0.516 -0.112  0.139] ...  ready  tcp=[ 0.451 -0.047  0.139]  xy_dist=68.3mm  (intended 160.0mm)
+  [WARNING] Robot only reached 68.3mm from hole (intended 160.0mm). Workspace limit?
+  [WARNING] TCP is 92mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 48.2 -48.4 119.5] mm  dist=137.7mm
+  [start_align] scale   = 1.000
+    [ep 2] settling to far-start [ 0.516 -0.112  0.139] ...  ready  tcp=[ 0.451 -0.046  0.139]  xy_dist=67.2mm  (intended 160.0mm)
+  [WARNING] Robot only reached 67.2mm from hole (intended 160.0mm). Workspace limit?
+  [WARNING] TCP is 93mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 48.  -47.  119.5] mm  dist=137.1mm
+  [start_align] scale   = 1.000
+    [ep 3] settling to far-start [ 0.516 -0.112  0.139] ...  ready  tcp=[ 0.451 -0.046  0.139]  xy_dist=67.2mm  (intended 160.0mm)
+  [WARNING] Robot only reached 67.2mm from hole (intended 160.0mm). Workspace limit?
+  [WARNING] TCP is 93mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 48.3 -46.7 119.5] mm  dist=137.1mm
+  [start_align] scale   = 1.000
+    [ep 4] settling to far-start [ 0.516 -0.112  0.139] ...  ready  tcp=[ 0.45  -0.046  0.139]  xy_dist=66.8mm  (intended 160.0mm)
+  [WARNING] Robot only reached 66.8mm from hole (intended 160.0mm). Workspace limit?
+  [WARNING] TCP is 93mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 47.  -47.4 119.5] mm  dist=136.9mm
+  [start_align] scale   = 1.000
+    [ep 5] settling to far-start [ 0.516 -0.112  0.139] ...  ready  tcp=[ 0.45  -0.046  0.139]  xy_dist=66.5mm  (intended 160.0mm)
+  [WARNING] Robot only reached 66.5mm from hole (intended 160.0mm). Workspace limit?
+  [WARNING] TCP is 93mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 47.1 -46.9 119.5] mm  dist=136.8mm
+  [start_align] scale   = 1.000
+{"method": "state+raw", "tag": "r160_a315", "ok": "0/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 45s
+    [ep 1] settling to far-start [0.623 0.001 0.139] ...  ready  tcp=[0.416 0.001 0.122]  xy_dist=12.9mm  (intended 220.0mm)
+  [WARNING] Robot only reached 12.9mm from hole (intended 220.0mm). Workspace limit?
+  [WARNING] TCP is 208mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [1.290e+01 1.000e-01 1.035e+02] mm  dist=104.3mm
+  [start_align] scale   = 1.000
+    [ep 2] settling to far-start [0.623 0.001 0.139] ...  ready  tcp=[0.45  0.001 0.139]  xy_dist=47.1mm  (intended 220.0mm)
+  [WARNING] Robot only reached 47.1mm from hole (intended 220.0mm). Workspace limit?
+  [WARNING] TCP is 173mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 47.1   0.  119.5] mm  dist=128.5mm
+  [start_align] scale   = 1.000
+    [ep 3] settling to far-start [0.623 0.001 0.139] ...  ready  tcp=[0.451 0.001 0.139]  xy_dist=48.1mm  (intended 220.0mm)
+  [WARNING] Robot only reached 48.1mm from hole (intended 220.0mm). Workspace limit?
+  [WARNING] TCP is 172mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 48.1   0.  119.5] mm  dist=128.8mm
+  [start_align] scale   = 1.000
+    [ep 4] settling to far-start [0.623 0.001 0.139] ...  ready  tcp=[0.45  0.001 0.139]  xy_dist=47.4mm  (intended 220.0mm)
+  [WARNING] Robot only reached 47.4mm from hole (intended 220.0mm). Workspace limit?
+  [WARNING] TCP is 173mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 47.4   0.  119.5] mm  dist=128.6mm
+  [start_align] scale   = 1.000
+    [ep 5] settling to far-start [0.623 0.001 0.139] ...  ready  tcp=[0.45  0.001 0.139]  xy_dist=47.0mm  (intended 220.0mm)
+  [WARNING] Robot only reached 47.0mm from hole (intended 220.0mm). Workspace limit?
+  [WARNING] TCP is 173mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 47.    0.  119.5] mm  dist=128.4mm
+  [start_align] scale   = 1.000
+{"method": "state+raw", "tag": "r220_a000", "ok": "0/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 48s
+    [ep 1] settling to far-start [0.559 0.157 0.139] ...  ready  tcp=[0.454 0.053 0.139]  xy_dist=72.8mm  (intended 220.0mm)
+  [WARNING] Robot only reached 72.8mm from hole (intended 220.0mm). Workspace limit?
+  [WARNING] TCP is 147mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 51.1  51.8 119.7] mm  dist=140.1mm
+  [start_align] scale   = 1.000
+    [ep 2] settling to far-start [0.559 0.157 0.139] ...  ready  tcp=[0.454 0.053 0.139]  xy_dist=73.2mm  (intended 220.0mm)
+  [WARNING] Robot only reached 73.2mm from hole (intended 220.0mm). Workspace limit?
+  [WARNING] TCP is 147mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 51.   52.5 119.7] mm  dist=140.3mm
+  [start_align] scale   = 1.000
+    [ep 3] settling to far-start [0.559 0.157 0.139] ...  ready  tcp=[0.455 0.054 0.139]  xy_dist=74.0mm  (intended 220.0mm)
+  [WARNING] Robot only reached 74.0mm from hole (intended 220.0mm). Workspace limit?
+  [WARNING] TCP is 146mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 52.   52.7 119.7] mm  dist=140.7mm
+  [start_align] scale   = 1.000
+    [ep 4] settling to far-start [0.559 0.157 0.139] ...  ready  tcp=[0.455 0.052 0.139]  xy_dist=73.0mm  (intended 220.0mm)
+  [WARNING] Robot only reached 73.0mm from hole (intended 220.0mm). Workspace limit?
+  [WARNING] TCP is 147mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 52.   51.2 119.7] mm  dist=140.2mm
+  [start_align] scale   = 1.000
+    [ep 5] settling to far-start [0.559 0.157 0.139] ...  ready  tcp=[0.454 0.053 0.139]  xy_dist=72.8mm  (intended 220.0mm)
+  [WARNING] Robot only reached 72.8mm from hole (intended 220.0mm). Workspace limit?
+  [WARNING] TCP is 147mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 50.9  52.1 119.7] mm  dist=140.1mm
+  [start_align] scale   = 1.000
+{"method": "state+raw", "tag": "r220_a045", "ok": "4/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 16s
+    [ep 1] settling to far-start [0.403 0.221 0.139] ...  ready  tcp=[0.403 0.06  0.139]  xy_dist=58.6mm  (intended 220.0mm)
+  [WARNING] Robot only reached 58.6mm from hole (intended 220.0mm). Workspace limit?
+  [WARNING] TCP is 161mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ -0.   58.6 119.9] mm  dist=133.4mm
+  [start_align] scale   = 1.000
+    [ep 2] settling to far-start [0.403 0.221 0.139] ...  ready  tcp=[0.403 0.06  0.139]  xy_dist=58.8mm  (intended 220.0mm)
+  [WARNING] Robot only reached 58.8mm from hole (intended 220.0mm). Workspace limit?
+  [WARNING] TCP is 161mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ -0.   58.8 119.9] mm  dist=133.5mm
+  [start_align] scale   = 1.000
+    [ep 3] settling to far-start [0.403 0.221 0.139] ...  ready  tcp=[0.402 0.008 0.116]  xy_dist=6.7mm  (intended 220.0mm)
+  [WARNING] Robot only reached 6.7mm from hole (intended 220.0mm). Workspace limit?
+  [WARNING] TCP is 215mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-0.6  6.7 96.7] mm  dist=97.0mm
+  [start_align] scale   = 1.000
+    [ep 4] settling to far-start [0.403 0.221 0.139] ...  ready  tcp=[0.402 0.007 0.116]  xy_dist=6.4mm  (intended 220.0mm)
+  [WARNING] Robot only reached 6.4mm from hole (intended 220.0mm). Workspace limit?
+  [WARNING] TCP is 215mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-0.5  6.3 96.8] mm  dist=97.0mm
+  [start_align] scale   = 1.000
+    [ep 5] settling to far-start [0.403 0.221 0.139] ...  ready  tcp=[0.403 0.06  0.139]  xy_dist=59.0mm  (intended 220.0mm)
+  [WARNING] Robot only reached 59.0mm from hole (intended 220.0mm). Workspace limit?
+  [WARNING] TCP is 161mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ -0.   59.  119.9] mm  dist=133.6mm
+  [start_align] scale   = 1.000
+{"method": "state+raw", "tag": "r220_a090", "ok": "3/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 22s
+    [ep 1] settling to far-start [0.247 0.157 0.139] ...  ready  tcp=[0.248 0.156 0.139]  xy_dist=219.1mm  (intended 220.0mm)
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-154.9  154.9  120.1] mm  dist=249.9mm
+  [start_align] scale   = 1.000
+    [ep 2] settling to far-start [0.247 0.157 0.139] ...  ready  tcp=[0.248 0.156 0.139]  xy_dist=219.1mm  (intended 220.0mm)
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-154.9  155.   120.1] mm  dist=249.8mm
+  [start_align] scale   = 1.000
+    [ep 3] settling to far-start [0.247 0.157 0.139] ...  ready  tcp=[0.248 0.156 0.139]  xy_dist=219.1mm  (intended 220.0mm)
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-154.9  155.   120.1] mm  dist=249.8mm
+  [start_align] scale   = 1.000
+    [ep 4] settling to far-start [0.247 0.157 0.139] ...  ready  tcp=[0.248 0.156 0.139]  xy_dist=219.1mm  (intended 220.0mm)
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-154.9  155.   120.1] mm  dist=249.9mm
+  [start_align] scale   = 1.000
+    [ep 5] settling to far-start [0.247 0.157 0.139] ...  ready  tcp=[0.248 0.156 0.139]  xy_dist=219.1mm  (intended 220.0mm)
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-154.9  154.9  120.1] mm  dist=249.8mm
+  [start_align] scale   = 1.000
+{"method": "state+raw", "tag": "r220_a135", "ok": "0/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 46s
+    [ep 1] settling to far-start [0.183 0.001 0.139] ...  ready  tcp=[0.356 0.001 0.138]  xy_dist=47.2mm  (intended 220.0mm)
+  [WARNING] Robot only reached 47.2mm from hole (intended 220.0mm). Workspace limit?
+  [WARNING] TCP is 173mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-47.2   0.  119.5] mm  dist=128.4mm
+  [start_align] scale   = 1.000
+    [ep 2] settling to far-start [0.183 0.001 0.139] ...  ready  tcp=[0.356 0.001 0.138]  xy_dist=46.9mm  (intended 220.0mm)
+  [WARNING] Robot only reached 46.9mm from hole (intended 220.0mm). Workspace limit?
+  [WARNING] TCP is 173mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-46.9   0.  119.5] mm  dist=128.4mm
+  [start_align] scale   = 1.000
+    [ep 3] settling to far-start [0.183 0.001 0.139] ...  ready  tcp=[0.356 0.001 0.138]  xy_dist=47.3mm  (intended 220.0mm)
+  [WARNING] Robot only reached 47.3mm from hole (intended 220.0mm). Workspace limit?
+  [WARNING] TCP is 173mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-47.3   0.  119.5] mm  dist=128.5mm
+  [start_align] scale   = 1.000
+    [ep 4] settling to far-start [0.183 0.001 0.139] ...  ready  tcp=[0.356 0.001 0.138]  xy_dist=47.0mm  (intended 220.0mm)
+  [WARNING] Robot only reached 47.0mm from hole (intended 220.0mm). Workspace limit?
+  [WARNING] TCP is 173mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-47.    0.  119.5] mm  dist=128.4mm
+  [start_align] scale   = 1.000
+    [ep 5] settling to far-start [0.183 0.001 0.139] ...  ready  tcp=[0.355 0.001 0.139]  xy_dist=47.6mm  (intended 220.0mm)
+  [WARNING] Robot only reached 47.6mm from hole (intended 220.0mm). Workspace limit?
+  [WARNING] TCP is 172mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-47.6   0.  119.5] mm  dist=128.7mm
+  [start_align] scale   = 1.000
+{"method": "state+raw", "tag": "r220_a180", "ok": "0/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 44s
+    [ep 1] settling to far-start [ 0.247 -0.155  0.139] ...  ready  tcp=[ 0.248 -0.154  0.139]  xy_dist=219.1mm  (intended 220.0mm)
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-155.1 -154.8  120. ] mm  dist=249.9mm
+  [start_align] scale   = 1.000
+    [ep 2] settling to far-start [ 0.247 -0.155  0.139] ...  ready  tcp=[ 0.248 -0.154  0.139]  xy_dist=219.1mm  (intended 220.0mm)
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-155.1 -154.8  120. ] mm  dist=249.9mm
+  [start_align] scale   = 1.000
+    [ep 3] settling to far-start [ 0.247 -0.155  0.139] ...  ready  tcp=[ 0.248 -0.154  0.139]  xy_dist=219.1mm  (intended 220.0mm)
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-155.1 -154.8  120. ] mm  dist=249.9mm
+  [start_align] scale   = 1.000
+    [ep 4] settling to far-start [ 0.247 -0.155  0.139] ...  ready  tcp=[ 0.248 -0.154  0.139]  xy_dist=219.2mm  (intended 220.0mm)
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-155.1 -154.8  120. ] mm  dist=249.9mm
+  [start_align] scale   = 1.000
+    [ep 5] settling to far-start [ 0.247 -0.155  0.139] ...  ready  tcp=[ 0.248 -0.154  0.139]  xy_dist=219.1mm  (intended 220.0mm)
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [-155.1 -154.8  120. ] mm  dist=249.9mm
+  [start_align] scale   = 1.000
+{"method": "state+raw", "tag": "r220_a225", "ok": "0/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 47s
+    [ep 1] settling to far-start [ 0.403 -0.219  0.139] ...  ready  tcp=[ 0.403 -0.059  0.139]  xy_dist=60.4mm  (intended 220.0mm)
+  [WARNING] Robot only reached 60.4mm from hole (intended 220.0mm). Workspace limit?
+  [WARNING] TCP is 160mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ -0.  -60.4 119.9] mm  dist=134.2mm
+  [start_align] scale   = 1.000
+    [ep 2] settling to far-start [ 0.403 -0.219  0.139] ...  ready  tcp=[ 0.403 -0.059  0.139]  xy_dist=60.1mm  (intended 220.0mm)
+  [WARNING] Robot only reached 60.1mm from hole (intended 220.0mm). Workspace limit?
+  [WARNING] TCP is 160mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ -0.  -60.1 119.9] mm  dist=134.1mm
+  [start_align] scale   = 1.000
+    [ep 3] settling to far-start [ 0.403 -0.219  0.139] ...  ready  tcp=[ 0.403 -0.059  0.139]  xy_dist=59.7mm  (intended 220.0mm)
+  [WARNING] Robot only reached 59.7mm from hole (intended 220.0mm). Workspace limit?
+  [WARNING] TCP is 160mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ -0.  -59.7 119.9] mm  dist=133.9mm
+  [start_align] scale   = 1.000
+    [ep 4] settling to far-start [ 0.403 -0.219  0.139] ...  ready  tcp=[ 0.403 -0.06   0.139]  xy_dist=61.1mm  (intended 220.0mm)
+  [WARNING] Robot only reached 61.1mm from hole (intended 220.0mm). Workspace limit?
+  [WARNING] TCP is 159mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ -0.  -61.1 119.9] mm  dist=134.5mm
+  [start_align] scale   = 1.000
+    [ep 5] settling to far-start [ 0.403 -0.219  0.139] ...  ready  tcp=[ 0.403 -0.059  0.139]  xy_dist=59.5mm  (intended 220.0mm)
+  [WARNING] Robot only reached 59.5mm from hole (intended 220.0mm). Workspace limit?
+  [WARNING] TCP is 160mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ -0.  -59.5 119.9] mm  dist=133.9mm
+  [start_align] scale   = 1.000
+{"method": "state+raw", "tag": "r220_a270", "ok": "0/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 45s
+    [ep 1] settling to far-start [ 0.559 -0.155  0.139] ...  ready  tcp=[ 0.451 -0.047  0.139]  xy_dist=68.1mm  (intended 220.0mm)
+  [WARNING] Robot only reached 68.1mm from hole (intended 220.0mm). Workspace limit?
+  [WARNING] TCP is 152mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 48.1 -48.2 119.5] mm  dist=137.6mm
+  [start_align] scale   = 1.000
+    [ep 2] settling to far-start [ 0.559 -0.155  0.139] ...  ready  tcp=[ 0.45  -0.046  0.139]  xy_dist=66.3mm  (intended 220.0mm)
+  [WARNING] Robot only reached 66.3mm from hole (intended 220.0mm). Workspace limit?
+  [WARNING] TCP is 154mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 46.9 -46.9 119.5] mm  dist=136.7mm
+  [start_align] scale   = 1.000
+    [ep 3] settling to far-start [ 0.559 -0.155  0.139] ...  ready  tcp=[ 0.451 -0.048  0.139]  xy_dist=68.1mm  (intended 220.0mm)
+  [WARNING] Robot only reached 68.1mm from hole (intended 220.0mm). Workspace limit?
+  [WARNING] TCP is 152mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 47.7 -48.6 119.5] mm  dist=137.6mm
+  [start_align] scale   = 1.000
+    [ep 4] settling to far-start [ 0.559 -0.155  0.139] ...  ready  tcp=[ 0.45  -0.047  0.139]  xy_dist=67.3mm  (intended 220.0mm)
+  [WARNING] Robot only reached 67.3mm from hole (intended 220.0mm). Workspace limit?
+  [WARNING] TCP is 153mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 46.7 -48.5 119.5] mm  dist=137.2mm
+  [start_align] scale   = 1.000
+    [ep 5] settling to far-start [ 0.559 -0.155  0.139] ...  ready  tcp=[ 0.451 -0.047  0.139]  xy_dist=68.2mm  (intended 220.0mm)
+  [WARNING] Robot only reached 68.2mm from hole (intended 220.0mm). Workspace limit?
+  [WARNING] TCP is 152mm from intended far-start — workspace limit. Transform will adapt to actual position.
+  [start_align] v_train = [150. 100. 120.] mm  dist=216.6mm
+  [start_align] v_real  = [ 48.2 -48.3 119.5] mm  dist=137.6mm
+  [start_align] scale   = 1.000
+{"method": "state+raw", "tag": "r220_a315", "ok": "0/5", "canon_err_mm_p95": NaN, "img_vs_real_first": null} | 44s
+Exception ignored in: <function Renderer.__del__ at 0x7d2c85353880>
+Traceback (most recent call last):
+  File "/home/rewida/miniconda3/envs/equi/lib/python3.10/site-packages/mujoco/renderer.py", line 335, in __del__
+  File "/home/rewida/miniconda3/envs/equi/lib/python3.10/site-packages/mujoco/renderer.py", line 321, in close
+  File "/home/rewida/miniconda3/envs/equi/lib/python3.10/site-packages/mujoco/egl/__init__.py", line 129, in free
+TypeError: 'NoneType' object is not callable
+Exception ignored in: <function GLContext.__del__ at 0x7d2c85352ef0>
+Traceback (most recent call last):
+  File "/home/rewida/miniconda3/envs/equi/lib/python3.10/site-packages/mujoco/egl/__init__.py", line 138, in __del__
+  File "/home/rewida/miniconda3/envs/equi/lib/python3.10/site-packages/mujoco/egl/__init__.py", line 129, in free
+TypeError: 'NoneType' object is not callable
+Exception ignored in: <function Renderer.__del__ at 0x7d2c85353880>
+Traceback (most recent call last):
+  File "/home/rewida/miniconda3/envs/equi/lib/python3.10/site-packages/mujoco/renderer.py", line 335, in __del__
+  File "/home/rewida/miniconda3/envs/equi/lib/python3.10/site-packages/mujoco/renderer.py", line 321, in close
+  File "/home/rewida/miniconda3/envs/equi/lib/python3.10/site-packages/mujoco/egl/__init__.py", line 129, in free
+TypeError: 'NoneType' object is not callable
+Exception ignored in: <function GLContext.__del__ at 0x7d2c85352ef0>
+Traceback (most recent call last):
+  File "/home/rewida/miniconda3/envs/equi/lib/python3.10/site-packages/mujoco/egl/__init__.py", line 138, in __del__
+  File "/home/rewida/miniconda3/envs/equi/lib/python3.10/site-packages/mujoco/egl/__init__.py", line 129, in free
+TypeError: 'NoneType' object is not callable

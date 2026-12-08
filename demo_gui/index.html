@@ -1,0 +1,300 @@
+<title>GeoWrap Demo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+:root {
+  --bg: #f3f4f1; --surface: #ffffff; --sunken: #e9ebe6; --ink: #171b22; --muted: #5a6270; --line: #d8dbd4;
+  --accent: #2350c8; --accent-ink: #ffffff; --amber: #b86e00; --amber-soft: #fbefd9;
+  --ok: #1f7a3a; --ok-soft: #e1f2e6; --bad: #b3261e; --bad-soft: #f8e1df; --media: #e4e6e1;
+  --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --cond: "IBM Plex Sans Condensed", "IBM Plex Sans", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #111418; --surface: #181c22; --sunken: #1f242b; --ink: #e7e9ec; --muted: #9aa3b0; --line: #2b3038;
+    --accent: #7096ff; --accent-ink: #0d1220; --amber: #e3a43a; --amber-soft: #2d2412;
+    --ok: #57c47f; --ok-soft: #14271b; --bad: #f2726a; --bad-soft: #2e1716; --media: #0c0e11;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #111418; --surface: #181c22; --sunken: #1f242b; --ink: #e7e9ec; --muted: #9aa3b0; --line: #2b3038;
+  --accent: #7096ff; --accent-ink: #0d1220; --amber: #e3a43a; --amber-soft: #2d2412;
+  --ok: #57c47f; --ok-soft: #14271b; --bad: #f2726a; --bad-soft: #2e1716; --media: #0c0e11;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.55 var(--sans); }
+.wrap { max-width: 1240px; margin: 0 auto; padding-inline: clamp(16px, 3vw, 32px); padding-block: 28px 40px; display: grid; gap: 24px; }
+
+/* header */
+.top { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 24px; align-items: end; }
+.brand { font: 600 40px/1 var(--cond); letter-spacing: -0.01em; margin: 0; text-wrap: balance; }
+.brand small { display: block; font: 500 12px/1.4 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin-bottom: 10px; }
+.lede { margin: 12px 0 0; max-width: 60ch; color: var(--muted); }
+.pipe { margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px 14px 10px; }
+.pipe svg { width: 100%; height: auto; display: block; }
+.pipe figcaption { font: 12px/1.45 var(--sans); color: var(--muted); margin-top: 6px; }
+
+/* layout */
+.layout { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 24px; align-items: start; }
+.rail { display: grid; gap: 16px; position: sticky; top: calc(env(safe-area-inset-top, 0px) + 16px); }
+.label { font: 500 11px/1 var(--mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin: 0; }
+.plist { display: grid; gap: 8px; }
+.pbtn { all: unset; box-sizing: border-box; display: grid; gap: 4px; padding: 11px 13px; border-radius: 9px; cursor: pointer;
+  background: var(--surface); border: 1px solid var(--line); }
+.pbtn:hover { border-color: var(--muted); }
+.pbtn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.pbtn[aria-checked="true"] { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+.pname { font: 600 15px/1.25 var(--sans); }
+.ptags { display: flex; flex-wrap: wrap; gap: 6px; }
+.tag { font: 500 11px/1 var(--mono); padding: 4px 6px; border-radius: 4px; background: var(--sunken); color: var(--muted); }
+.tag.img { background: var(--amber-soft); color: var(--amber); }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px; display: grid; gap: 10px; }
+.meta { font-size: 13px; color: var(--muted); display: grid; gap: 2px; }
+.meta b { color: var(--ink); font-weight: 500; }
+.bars { display: grid; gap: 9px; }
+.bar { display: grid; grid-template-columns: minmax(0, 1fr) 44px; gap: 4px 8px; align-items: center; font-size: 12.5px; }
+.bar span { color: var(--muted); }
+.bar output { font: 500 13px/1 var(--mono); text-align: right; font-variant-numeric: tabular-nums; }
+.track { grid-column: 1 / -1; height: 6px; background: var(--sunken); border-radius: 3px; overflow: hidden; }
+.fill { height: 100%; border-radius: 3px; background: var(--muted); }
+.fill.bad { background: var(--bad); } .fill.ours { background: var(--accent); } .fill.state { background: var(--amber); }
+.small { font-size: 12px; color: var(--muted); margin: 0; }
+
+/* steps */
+.steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.step { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px; display: grid; gap: 10px; align-content: start; }
+.step.locked { opacity: 0.55; }
+.shead { display: flex; align-items: baseline; gap: 10px; }
+.num { font: 600 13px/1 var(--mono); color: var(--muted); }
+.stitle { font: 600 18px/1.2 var(--cond); margin: 0; }
+.media { position: relative; width: 100%; aspect-ratio: var(--ar, 1 / 1); max-width: 100%; background: var(--media); border-radius: 8px; overflow: hidden; display: grid; place-items: center; }
+.media video, .media img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.empty { font-size: 13px; color: var(--muted); padding: 16px; text-align: center; max-width: 30ch; }
+.row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.btn { all: unset; box-sizing: border-box; cursor: pointer; font: 600 14px/1 var(--sans); padding: 10px 14px; border-radius: 8px;
+  background: var(--accent); color: var(--accent-ink); }
+.btn.ghost { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1px var(--line); }
+.btn.ghost[aria-pressed="true"] { box-shadow: inset 0 0 0 2px var(--accent); color: var(--accent); }
+.btn.amber { background: var(--amber); color: var(--surface); }
+.btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.btn[disabled] { opacity: 0.45; cursor: not-allowed; }
+.cap { font-size: 13px; color: var(--muted); margin: 0; }
+.chip { display: inline-flex; align-items: center; gap: 6px; font: 500 13px/1.2 var(--sans); padding: 6px 10px; border-radius: 999px; background: var(--amber-soft); color: var(--amber); }
+.badge { display: inline-flex; align-items: center; gap: 6px; font: 600 13px/1 var(--sans); padding: 7px 10px; border-radius: 6px; }
+.badge.ok { background: var(--ok-soft); color: var(--ok); } .badge.bad { background: var(--bad-soft); color: var(--bad); }
+.badge .mono { font: 500 12px/1 var(--mono); opacity: 0.85; }
+.view { display: grid; gap: 6px; }
+.note { font-size: 12.5px; color: var(--muted); margin: 4px 0 0; max-width: 90ch; }
+
+@media (max-width: 960px) {
+  .top, .layout { grid-template-columns: minmax(0, 1fr); }
+  .rail { position: static; }
+  .plist { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+}
+@media (max-width: 640px) {
+  .steps { grid-template-columns: minmax(0, 1fr); }
+  .brand { font-size: 32px; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div>
+      <h1 class="brand"><small>Post-hoc geometric wrapper</small>GeoWrap</h1>
+      <p class="lede">A policy trained with its target at one pose fails once the target moves. GeoWrap leaves the
+        trained policy untouched: it maps what the policy observes into the training frame and maps the action
+        back. Pick a policy we tested, then step through a new configuration.</p>
+    </div>
+    <figure class="pipe" aria-label="GeoWrap pipeline">
+      <svg viewBox="0 0 560 92" role="img" aria-labelledby="pipeT">
+        <title id="pipeT">World observation is mapped by Phi into the training frame, the frozen policy acts, Phi inverse maps the action back to the world.</title>
+        <defs><marker id="ah" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="var(--muted)"/></marker></defs>
+        <g font-family="IBM Plex Mono, monospace" font-size="12" fill="var(--ink)">
+          <rect x="2" y="24" width="92" height="40" rx="6" fill="var(--sunken)" stroke="var(--line)"/>
+          <text x="48" y="42" text-anchor="middle">state s</text><text x="48" y="57" text-anchor="middle" fill="var(--muted)" font-size="10">new config</text>
+          <rect x="128" y="24" width="56" height="40" rx="6" fill="var(--amber-soft)" stroke="var(--amber)"/>
+          <text x="156" y="49" text-anchor="middle" fill="var(--amber)" font-size="16">&#934;</text>
+          <rect x="218" y="16" width="124" height="56" rx="8" fill="var(--surface)" stroke="var(--ink)"/>
+          <text x="280" y="41" text-anchor="middle" font-size="14">&#960; (frozen)</text><text x="280" y="58" text-anchor="middle" fill="var(--muted)" font-size="10">training frame</text>
+          <rect x="376" y="24" width="56" height="40" rx="6" fill="var(--amber-soft)" stroke="var(--amber)"/>
+          <text x="401" y="49" text-anchor="middle" fill="var(--amber)" font-size="16">&#934;<tspan font-size="10" dy="-7">&#8722;1</tspan></text>
+          <rect x="466" y="24" width="92" height="40" rx="6" fill="var(--sunken)" stroke="var(--line)"/>
+          <text x="512" y="42" text-anchor="middle">action a</text><text x="512" y="57" text-anchor="middle" fill="var(--muted)" font-size="10">world frame</text>
+        </g>
+        <g stroke="var(--muted)" stroke-width="1.5" fill="none" marker-end="url(#ah)">
+          <line x1="94" y1="44" x2="124" y2="44"/><line x1="184" y1="44" x2="214" y2="44"/>
+          <line x1="342" y1="44" x2="372" y2="44"/><line x1="432" y1="44" x2="462" y2="44"/>
+        </g>
+      </svg>
+      <figcaption>&#934; uses the target's measured pose. The image is passed unchanged unless noted.</figcaption>
+    </figure>
+  </header>
+
+  <main class="layout">
+    <aside class="rail">
+      <p class="label" id="plabel">Policy</p>
+      <div class="plist" role="radiogroup" aria-labelledby="plabel" id="plist"></div>
+      <div class="card">
+        <p class="label">Measured over all moved configurations</p>
+        <div class="meta" id="pmeta"></div>
+        <div class="bars" id="bars"></div>
+        <p class="small" id="pn"></p>
+      </div>
+    </aside>
+
+    <section aria-label="Demonstration">
+      <ol class="steps">
+        <li class="step" id="s1">
+          <div class="shead"><span class="num">1</span><h2 class="stitle">Trained configuration</h2></div>
+          <div class="media"><video id="v1" muted playsinline loop controls preload="metadata"></video></div>
+          <p class="cap" id="c1"></p>
+        </li>
+        <li class="step" id="s2">
+          <div class="shead"><span class="num">2</span><h2 class="stitle">Unseen configuration</h2></div>
+          <div class="media"><img id="i2" alt="" hidden><div class="empty" id="e2">Generate a configuration the policy was never trained on.</div></div>
+          <div class="row"><button class="btn amber" id="b2" type="button">Generate unseen configuration</button><span class="chip" id="chip" hidden></span></div>
+          <p class="cap" id="c2"></p>
+        </li>
+        <li class="step locked" id="s3">
+          <div class="shead"><span class="num">3</span><h2 class="stitle">Base policy</h2></div>
+          <div class="media"><video id="v3" muted playsinline controls preload="none" hidden></video><div class="empty" id="e3">Runs the trained policy unchanged on the new configuration.</div></div>
+          <div class="row"><button class="btn" id="b3" type="button" disabled>Run base policy</button><span id="r3"></span></div>
+        </li>
+        <li class="step locked" id="s4">
+          <div class="shead"><span class="num">4</span><h2 class="stitle">With GeoWrap</h2></div>
+          <div class="media"><video id="v4" muted playsinline controls preload="none" hidden></video><div class="empty" id="e4">Runs the same frozen policy inside GeoWrap.</div></div>
+          <div class="row" id="b4row"></div>
+          <div class="view" id="viewbox" hidden>
+            <p class="label">What the policy sees</p>
+            <div class="media"><video id="v5" muted playsinline controls preload="none"></video></div>
+            <p class="cap" id="c5"></p>
+          </div>
+        </li>
+      </ol>
+      <p class="note">Videos are single example episodes recorded in simulation with the released checkpoints. The bars on the left
+        are success rates over all moved configurations we evaluated; at small shifts some policies also succeed without GeoWrap.</p>
+    </section>
+  </main>
+</div>
+
+<script>
+const M = [{"id": "dp_pusht", "arch": "Diffusion Policy", "task": "Push-T", "input": "state", "source": "Chi et al. 2023, original release", "inputs": "T keypoints + agent position", "target": "goal", "rates": [["In distribution", 68], ["Base policy, moved goal", 0], ["GeoWrap, moved goal", 61]], "n": "420 episodes over 21 moved goals", "id_video": "assets/dp_pusht/id.mp4", "id_photo": "assets/dp_pusht/id.jpg", "id_steps": 279, "configs": [{"desc": "Goal rotated 180\u00b0", "photo": "assets/dp_pusht/cfg0.jpg", "naive": "assets/dp_pusht/cfg0_naive.mp4", "ours": "assets/dp_pusht/cfg0_ours.mp4", "naive_ok": false, "naive_steps": 300, "ours_ok": true, "ours_steps": 220}, {"desc": "Goal moved 100 px", "photo": "assets/dp_pusht/cfg1.jpg", "naive": "assets/dp_pusht/cfg1_naive.mp4", "ours": "assets/dp_pusht/cfg1_ours.mp4", "naive_ok": false, "naive_steps": 300, "ours_ok": true, "ours_steps": 203}, {"desc": "Goal rotated 90\u00b0 and moved 60 px", "photo": "assets/dp_pusht/cfg2.jpg", "naive": "assets/dp_pusht/cfg2_naive.mp4", "ours": "assets/dp_pusht/cfg2_ours.mp4", "naive_ok": false, "naive_steps": 300, "ours_ok": true, "ours_steps": 141}]}, {"id": "act_pusht", "arch": "ACT", "task": "Push-T", "input": "state", "source": "Community checkpoint (alexandersoare/act_pusht_keypoints)", "inputs": "T keypoints + agent position", "target": "goal", "rates": [["In distribution", 70], ["Base policy, moved goal", 0], ["GeoWrap, moved goal", 72]], "n": "900 episodes over 18 moved goals", "id_video": "assets/act_pusht/id.mp4", "id_photo": "assets/act_pusht/id.jpg", "id_steps": 91, "configs": [{"desc": "Goal rotated 180\u00b0", "photo": "assets/act_pusht/cfg0.jpg", "naive": "assets/act_pusht/cfg0_naive.mp4", "ours": "assets/act_pusht/cfg0_ours.mp4", "naive_ok": false, "naive_steps": 300, "ours_ok": true, "ours_steps": 91}, {"desc": "Goal moved 100 px", "photo": "assets/act_pusht/cfg1.jpg", "naive": "assets/act_pusht/cfg1_naive.mp4", "ours": "assets/act_pusht/cfg1_ours.mp4", "naive_ok": false, "naive_steps": 300, "ours_ok": true, "ours_steps": 91}, {"desc": "Goal rotated 270\u00b0 and moved 85 px", "photo": "assets/act_pusht/cfg2.jpg", "naive": "assets/act_pusht/cfg2_naive.mp4", "ours": "assets/act_pusht/cfg2_ours.mp4", "naive_ok": false, "naive_steps": 300, "ours_ok": true, "ours_steps": 91}]}, {"id": "dp_square", "arch": "Diffusion Policy", "task": "Square", "input": "state", "source": "Chi et al. 2023, original release", "inputs": "nut pose + gripper pose", "target": "peg fixture", "rates": [["In distribution", 93], ["Base policy, moved fixture", 5], ["GeoWrap, moved fixture", 55]], "n": "400 episodes over 20 moved fixtures; 81\u201390% where the arm can reach", "id_video": "assets/dp_square/id.mp4", "id_photo": "assets/dp_square/id.jpg", "id_steps": 143, "configs": [{"desc": "Peg fixture moved 10 cm sideways", "photo": "assets/dp_square/cfg0.jpg", "naive": "assets/dp_square/cfg0_naive.mp4", "ours": "assets/dp_square/cfg0_ours.mp4", "naive_ok": false, "naive_steps": 400, "ours_ok": true, "ours_steps": 136}, {"desc": "Peg fixture rotated 45\u00b0", "photo": "assets/dp_square/cfg1.jpg", "naive": "assets/dp_square/cfg1_naive.mp4", "ours": "assets/dp_square/cfg1_ours.mp4", "naive_ok": false, "naive_steps": 400, "ours_ok": true, "ours_steps": 138}, {"desc": "Peg fixture moved 10 cm toward the robot", "photo": "assets/dp_square/cfg2.jpg", "naive": "assets/dp_square/cfg2_naive.mp4", "ours": "assets/dp_square/cfg2_ours.mp4", "naive_ok": false, "naive_steps": 400, "ours_ok": true, "ours_steps": 116}]}, {"id": "dp_pusht_image", "arch": "Diffusion Policy", "task": "Push-T", "input": "image", "source": "LeRobot (lerobot/diffusion_pusht)", "inputs": "96\u00d796 camera image + agent position", "target": "goal", "rates": [["In distribution", 67], ["Base policy, moved goal", 0], ["GeoWrap, state only", 7], ["GeoWrap + canonical image", 51]], "n": "360 episodes over 18 moved goals", "canon": "exact image warp (fixed top-down camera)", "id_video": "assets/dp_pusht_image/id.mp4", "id_photo": "assets/dp_pusht_image/id.jpg", "id_steps": 202, "configs": [{"desc": "Goal rotated 90\u00b0", "photo": "assets/dp_pusht_image/cfg0.jpg", "naive": "assets/dp_pusht_image/cfg0_naive.mp4", "ours": "assets/dp_pusht_image/cfg0_ours.mp4", "naive_ok": false, "naive_steps": 300, "ours_ok": true, "ours_steps": 104, "state": "assets/dp_pusht_image/cfg0_state.mp4", "state_ok": false, "state_steps": 300, "view": "assets/dp_pusht_image/cfg0_ours_view.mp4"}, {"desc": "Goal moved 100 px", "photo": "assets/dp_pusht_image/cfg1.jpg", "naive": "assets/dp_pusht_image/cfg1_naive.mp4", "ours": "assets/dp_pusht_image/cfg1_ours.mp4", "naive_ok": false, "naive_steps": 300, "ours_ok": true, "ours_steps": 98, "state": "assets/dp_pusht_image/cfg1_state.mp4", "state_ok": false, "state_steps": 300, "view": "assets/dp_pusht_image/cfg1_ours_view.mp4"}, {"desc": "Goal rotated 180\u00b0", "photo": "assets/dp_pusht_image/cfg2.jpg", "naive": "assets/dp_pusht_image/cfg2_naive.mp4", "ours": "assets/dp_pusht_image/cfg2_ours.mp4", "naive_ok": false, "naive_steps": 300, "ours_ok": true, "ours_steps": 199, "state": "assets/dp_pusht_image/cfg2_state.mp4", "state_ok": false, "state_steps": 300, "view": "assets/dp_pusht_image/cfg2_ours_view.mp4"}]}, {"id": "act_aloha", "arch": "ACT", "task": "ALOHA cube transfer", "input": "image", "source": "LeRobot (lerobot/act_aloha_sim_transfer_cube_human)", "inputs": "top camera image + 14 joint angles", "target": "cube", "rates": [["In distribution", 83], ["Base policy, moved cube", 26], ["GeoWrap, state only", 13], ["GeoWrap + canonical image", 55]], "n": "200 episodes over 4 cube shifts", "canon": "oracle render of the canonical scene (upper bound)", "id_video": "assets/act_aloha/id.mp4", "id_photo": "assets/act_aloha/id.jpg", "id_steps": 265, "configs": [{"desc": "Cube moved 20 cm along the table, outside its training region", "photo": "assets/act_aloha/cfg0.jpg", "naive": "assets/act_aloha/cfg0_naive.mp4", "ours": "assets/act_aloha/cfg0_ours.mp4", "naive_ok": false, "naive_steps": 400, "ours_ok": true, "ours_steps": 284, "state": "assets/act_aloha/cfg0_state.mp4", "state_ok": false, "state_steps": 400, "view": "assets/act_aloha/cfg0_ours_view.mp4"}, {"desc": "Cube moved 10 cm along the table, outside its training region", "photo": "assets/act_aloha/cfg1.jpg", "naive": "assets/act_aloha/cfg1_naive.mp4", "ours": "assets/act_aloha/cfg1_ours.mp4", "naive_ok": false, "naive_steps": 400, "ours_ok": true, "ours_steps": 247, "state": "assets/act_aloha/cfg1_state.mp4", "state_ok": false, "state_steps": 400, "view": "assets/act_aloha/cfg1_ours_view.mp4"}, {"desc": "Cube moved 20 cm along the table, outside its training region", "photo": "assets/act_aloha/cfg2.jpg", "naive": "assets/act_aloha/cfg2_naive.mp4", "ours": "assets/act_aloha/cfg2_ours.mp4", "naive_ok": false, "naive_steps": 400, "ours_ok": true, "ours_steps": 263, "state": "assets/act_aloha/cfg2_state.mp4", "state_ok": false, "state_steps": 400, "view": "assets/act_aloha/cfg2_ours_view.mp4"}]}];
+const $ = id => document.getElementById(id);
+const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+let P = 0, C = -1;
+
+const hint = p => p.task === 'Push-T' ? 'Green: goal now. Dashed outline: where the goal was during training.'
+  : p.task === 'Square' ? 'The peg fixture sits where the policy never saw it during training.'
+  : 'The cube starts outside the region it was trained on.';
+
+function aspect(p) { return p.id === 'act_aloha' ? '4 / 3' : '1 / 1'; }
+
+function badge(ok, steps, horizon) {
+  return ok ? `<span class="badge ok">Succeeded <span class="mono">step ${steps}</span></span>`
+            : `<span class="badge bad">Failed <span class="mono">no success in ${steps} steps</span></span>`;
+}
+
+function play(v, src) {
+  v.hidden = false; v.src = src; v.currentTime = 0;
+  const pr = v.play(); if (pr && pr.catch) pr.catch(() => {});
+}
+
+function renderList() {
+  $('plist').innerHTML = M.map((p, i) => `
+    <button class="pbtn" role="radio" aria-checked="${i === P}" data-i="${i}" type="button">
+      <span class="pname">${p.arch} &middot; ${p.task}</span>
+      <span class="ptags"><span class="tag${p.input === 'image' ? ' img' : ''}">${p.input} input</span><span class="tag">${p.arch === 'ACT' ? 'ACT' : 'DP'}</span></span>
+    </button>`).join('');
+  $('plist').querySelectorAll('.pbtn').forEach(b => b.addEventListener('click', () => select(+b.dataset.i)));
+}
+
+function renderCard(p) {
+  $('pmeta').innerHTML = `<div><b>Source</b> ${p.source}</div><div><b>Sees</b> ${p.inputs}</div>`;
+  $('bars').innerHTML = p.rates.map(([name, v]) => {
+    const cls = /Base/.test(name) ? 'bad' : /state only/.test(name) ? 'state' : /GeoWrap/.test(name) ? 'ours' : '';
+    return `<div class="bar"><span>${name}</span><output>${v}%</output><div class="track"><div class="fill ${cls}" style="width:${v}%"></div></div></div>`;
+  }).join('');
+  $('pn').textContent = p.n + '.';
+}
+
+function resetFrom(step) {
+  if (step <= 2) {
+    $('i2').hidden = true; $('e2').hidden = false; $('chip').hidden = true; $('c2').textContent = ''; C = -1;
+    $('b2').textContent = 'Generate unseen configuration';
+  }
+  if (step <= 3) {
+    const v = $('v3'); v.pause(); v.removeAttribute('src'); v.hidden = true; $('e3').hidden = false; $('r3').innerHTML = '';
+    $('b3').disabled = true; $('s3').classList.add('locked');
+  }
+  const v4 = $('v4'); v4.pause(); v4.removeAttribute('src'); v4.hidden = true; $('e4').hidden = false;
+  $('v5').pause(); $('viewbox').hidden = true; $('s4').classList.add('locked');
+  renderOursButtons(true);
+}
+
+function renderOursButtons(disabled) {
+  const p = M[P];
+  const opts = p.input === 'image'
+    ? [['state', 'State only'], ['ours', '+ canonical image']]
+    : [['ours', 'Run with GeoWrap']];
+  $('b4row').innerHTML = opts.map(([k, l], i) =>
+    `<button class="btn${opts.length > 1 ? ' ghost' : ''}" data-k="${k}" type="button" ${disabled ? 'disabled' : ''} aria-pressed="false">${l}</button>`).join('')
+    + '<span id="r4"></span>';
+  $('b4row').querySelectorAll('button').forEach(b => b.addEventListener('click', () => runOurs(b.dataset.k)));
+}
+
+function select(i) {
+  P = i; const p = M[P];
+  document.querySelectorAll('.media').forEach(m => m.style.setProperty('--ar', aspect(p)));
+  renderList(); renderCard(p);
+  const v = $('v1'); v.poster = p.id_photo; v.src = p.id_video;
+  if (!reduce) { const pr = v.play(); if (pr && pr.catch) pr.catch(() => {}); }
+  $('c1').textContent = `Target at its training pose: the policy succeeds (step ${p.id_steps}).`;
+  resetFrom(2);
+}
+
+function generate() {
+  const p = M[P];
+  let k; do { k = Math.floor(Math.random() * p.configs.length); } while (p.configs.length > 1 && k === C);
+  C = k; const c = p.configs[C];
+  resetFrom(3);
+  $('i2').src = c.photo; $('i2').alt = c.desc; $('i2').hidden = false; $('e2').hidden = true;
+  $('chip').textContent = c.desc; $('chip').hidden = false; $('c2').textContent = hint(p);
+  $('b2').textContent = 'Generate another';
+  $('b3').disabled = false; $('s3').classList.remove('locked');
+}
+
+function runBase() {
+  const c = M[P].configs[C]; const v = $('v3');
+  $('e3').hidden = true; $('r3').innerHTML = '';
+  v.onended = () => { $('r3').innerHTML = badge(c.naive_ok, c.naive_steps); };
+  play(v, c.naive);
+  $('s4').classList.remove('locked'); renderOursButtons(false);
+}
+
+function runOurs(kind) {
+  const p = M[P], c = p.configs[C], v = $('v4');
+  $('b4row').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset.k === kind));
+  $('e4').hidden = true; $('r4').innerHTML = '';
+  const ok = kind === 'state' ? c.state_ok : c.ours_ok, steps = kind === 'state' ? c.state_steps : c.ours_steps;
+  v.onended = () => { $('r4').innerHTML = badge(ok, steps); };
+  play(v, kind === 'state' ? c.state : c.ours);
+  if (kind === 'ours' && c.view) {
+    $('viewbox').hidden = false; play($('v5'), c.view);
+    $('c5').textContent = `The image is canonicalized too: ${p.canon}. The target appears at its training pose.`;
+  } else if (kind === 'state' && p.input === 'image') {
+    $('viewbox').hidden = true;
+    $('r4').innerHTML = '';
+    v.onended = () => { $('r4').innerHTML = badge(ok, steps) + ' <span class="cap">State and image disagree.</span>'; };
+  } else { $('viewbox').hidden = true; }
+}
+
+$('b2').addEventListener('click', generate);
+$('b3').addEventListener('click', runBase);
+select(0);
+</script>

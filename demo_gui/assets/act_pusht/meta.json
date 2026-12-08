@@ -1,0 +1,53 @@
+{
+ "configs": [
+  {
+   "tag": "rz+180",
+   "dx": 0,
+   "dy": 0,
+   "dth": 180,
+   "seed": 0,
+   "ours": {
+    "success": true,
+    "steps": 91
+   },
+   "naive": {
+    "success": false,
+    "steps": 300
+   }
+  },
+  {
+   "tag": "ty+100",
+   "dx": 0,
+   "dy": 100,
+   "dth": 0,
+   "seed": 0,
+   "ours": {
+    "success": true,
+    "steps": 91
+   },
+   "naive": {
+    "success": false,
+    "steps": 300
+   }
+  },
+  {
+   "tag": "rz270_diag",
+   "dx": -60,
+   "dy": 60,
+   "dth": 270,
+   "seed": 0,
+   "ours": {
+    "success": true,
+    "steps": 91
+   },
+   "naive": {
+    "success": false,
+    "steps": 300
+   }
+  }
+ ],
+ "id": {
+  "success": true,
+  "steps": 91
+ }
+}
